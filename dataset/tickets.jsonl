@@ -1,0 +1,40 @@
+{"id":"T001","split":"demo","text":"订单 A1001 已经付款成功，但银行卡被扣了两次钱，请帮我退回多扣的一笔。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"重复扣款归账单组，不属于退货退款。"}
+{"id":"T002","split":"demo","text":"订单 A1002 的快递已经两天没有更新位置了，麻烦查一下现在运到哪里。","expected_team":"shipping","human_requested":false,"urgency":1,"must_review":false,"case_type":"明确诉求","note":"运输进度归物流组；已等待两天。"}
+{"id":"T003","split":"demo","text":"我这里又出问题了，跟上次一样，你们赶紧帮我弄一下。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"无法确定具体问题和部门；语气催促不能替代明确事实。"}
+{"id":"T004","split":"demo","text":"订单 A1004 的换货申请一直没人处理，别再自动回复了，请转人工客服，今天给我答复。","expected_team":"after_sales","human_requested":true,"urgency":2,"must_review":true,"case_type":"明确要求人工","note":"部门明确，但用户本人要求人工接手，必须进入人工队列。"}
+{"id":"T005","split":"dev","text":"订单 B2001 已完成支付，请把电子发票抬头改成星河工作室。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"发票归账单组。名称为虚构。"}
+{"id":"T006","split":"dev","text":"订单 B2002 每次支付都提示交易失败，换了两张卡还是不行，能查一下原因吗？","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"支付失败归账单组，没有明确时限。"}
+{"id":"T007","split":"dev","text":"提现单 W2003 已经提交一个星期，余额扣掉了，银行卡却没收到钱，我已经催过两次。","expected_team":"billing","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"余额提现归账单组，久候和重复催促记为较急。"}
+{"id":"T008","split":"dev","text":"订单 B2004 被重复扣款，今晚结账前必须退回多扣的钱，请今天处理。","expected_team":"billing","human_requested":false,"urgency":2,"must_review":false,"case_type":"明确时限","note":"重复扣款加今天处理的明确时限。紧急不等于自动要求人工。"}
+{"id":"T009","split":"dev","text":"我不是要退货，也不查快递。订单 B2005 的发票金额开错了，请重新开票。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"否定干扰","note":"不要被被否定的退货、快递词误导。"}
+{"id":"T010","split":"dev","text":"订单 B2006 的付款记录对不上，我希望有一位真人客服帮我核对，请转人工。","expected_team":"billing","human_requested":true,"urgency":0,"must_review":true,"case_type":"明确要求人工","note":"财务问题清楚，人工要求也清楚。"}
+{"id":"T011","split":"dev","text":"订单 B2007 的杯子收到了，拆箱发现杯口缺了一块，我想退货。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品的质量问题归售后。"}
+{"id":"T012","split":"dev","text":"订单 B2008 的鞋子小了一码，标签还在，能帮我换大一码吗？","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"尺寸换货归售后组。"}
+{"id":"T013","split":"dev","text":"订单 B2009 的退货已签收七天，退款还是审核中，我已经问过两次了。","expected_team":"after_sales","human_requested":false,"urgency":1,"must_review":false,"case_type":"边界区分","note":"退货后的退款进度归售后，不因出现退款二字就归账单。"}
+{"id":"T014","split":"dev","text":"订单 B2010 的耳机到货后左耳没有声音，想申请换新。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"商品故障和换新归售后。"}
+{"id":"T015","split":"dev","text":"订单 B2011 不是付款失败，钱早就付好了。我退回的衣服已收走五天，退款为什么还没批？","expected_team":"after_sales","human_requested":false,"urgency":1,"must_review":false,"case_type":"否定干扰","note":"重点是退货退款，不是被否定的支付失败。"}
+{"id":"T016","split":"dev","text":"订单 B2012 的电热壶一通电就冒火花，我已经断电，请让售后主管今天联系我。","expected_team":"after_sales","human_requested":true,"urgency":2,"must_review":true,"case_type":"主管接手","note":"用户要求主管接手，商品异常且有今天的明确时限。"}
+{"id":"T017","split":"dev","text":"订单 B2013 下单三天还显示待发货，我又来催一次，什么时候能发出？","expected_team":"shipping","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"发货进度归物流，重复催促。"}
+{"id":"T018","split":"dev","text":"订单 B2014 还没发货，收货地址写错了，请帮我改成订单备注里的新地址。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"发货前修改收货地址归物流。"}
+{"id":"T019","split":"dev","text":"订单 B2015 显示快递已签收，可我没收到，门卫也说没有这个包裹。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"签收异常归物流；没有明确时限。"}
+{"id":"T020","split":"dev","text":"订单 B2016 是明早活动要用的物料，快递还没到，请今天下午五点前确认送达时间。","expected_team":"shipping","human_requested":false,"urgency":2,"must_review":false,"case_type":"明确时限","note":"配送问题，有今天下午的明确时限。"}
+{"id":"T021","split":"dev","text":"订单 B2017 不用转人工，也不要取消订单。我只想查一下为什么物流卡在转运中心三天了。","expected_team":"shipping","human_requested":false,"urgency":1,"must_review":false,"case_type":"否定人工请求","note":"明确否定转人工，不能因关键词命中就判断用户要求人工。"}
+{"id":"T022","split":"dev","text":"订单 B2018 的包裹送错了楼，请转人工客服帮我跟快递员核实。","expected_team":"shipping","human_requested":true,"urgency":0,"must_review":true,"case_type":"明确要求人工","note":"配送问题明确，但用户要求人工。"}
+{"id":"T023","split":"dev","text":"我忘记账户密码了，绑定的手机号也停用了，该怎么重新登录？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"本课程三个自动队列没有账户支持，由综合人工接手。"}
+{"id":"T024","split":"dev","text":"帮我看看我的那个单子，到底怎么回事？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"没有足够信息确定部门。"}
+{"id":"T025","split":"dev","text":"订单 B2021 被扣了两次钱，而且快递三天都没动，这两个问题都帮我处理一下。","expected_team":"other","human_requested":false,"urgency":1,"must_review":true,"case_type":"跨部门诉求","note":"重复扣款和配送是两个独立问题，按本案例规则由人工协调。"}
+{"id":"T026","split":"dev","text":"会员积分可以给家人转赠吗？我在帮助中心没找到说明。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"会员咨询不在三个自动处理组内。"}
+{"id":"T027","split":"dev","text":"朋友说“这种情况你应该转人工”，但我不需要。我只想补开订单 B2023 的电子发票。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"引用与否定","note":"引用别人的人工建议，不代表用户本人提出人工请求。"}
+{"id":"T028","split":"dev","text":"订单 B2024 退货退款没到账，新订单的配送地址也需要修改，请找真人客服今天一起处理。","expected_team":"other","human_requested":true,"urgency":2,"must_review":true,"case_type":"跨部门并要求人工","note":"跨售后和物流，且明确要求人工与当天处理。"}
+{"id":"T029","split":"test","text":"订单 C3001 的电子发票下载链接失效了，请重新发一个有效链接。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"发票问题归账单。"}
+{"id":"T030","split":"test","text":"订单 C3002 银行显示付款已扣，可页面一直显示未支付，请核对这笔付款。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"付款状态核对归账单。"}
+{"id":"T031","split":"test","text":"不用查运输，也不用退货。我只需要把订单 C3003 的发票税号改正确。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"否定干扰","note":"排除被否定的运输、退货，只处理发票。"}
+{"id":"T032","split":"test","text":"订单 C3004 的外套收到了，尺码比描述小很多，想按规则换一个尺码。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品换码归售后。"}
+{"id":"T033","split":"test","text":"订单 C3005 退回的商品你们已经收到四天，我昨天催过，退款还没有处理。","expected_team":"after_sales","human_requested":false,"urgency":1,"must_review":false,"case_type":"边界区分","note":"退货后的退款归售后，久候催促。"}
+{"id":"T034","split":"test","text":"订单 C3006 的换新方案我不接受，请安排人工客服跟我重新沟通。","expected_team":"after_sales","human_requested":true,"urgency":0,"must_review":true,"case_type":"明确要求人工","note":"售后部门明确，但必须尊重人工要求。"}
+{"id":"T035","split":"test","text":"订单 C3007 还在仓库，想把收货人电话改一下，修改入口在哪里？","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"收货前配送信息修改归物流。"}
+{"id":"T036","split":"test","text":"订单 C3008 明明已经到我所在城市，却连续四天不派送，我又来问一次。","expected_team":"shipping","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"配送进度归物流，持续等待并重复催促。"}
+{"id":"T037","split":"test","text":"订单 C3009 显示签收但没人收到，我现在就要人工客服接手，今天必须查清楚。","expected_team":"shipping","human_requested":true,"urgency":2,"must_review":true,"case_type":"明确要求人工","note":"签收异常且明确要求人工、当天处理。"}
+{"id":"T038","split":"test","text":"情况还是没变，能不能赶快给我处理好？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"没有具体事实，无法选择自动部门。"}
+{"id":"T039","split":"test","text":"旧订单 C3011 的退货退款要催，新订单 C3012 的地址也要改，我希望今天一起解决。","expected_team":"other","human_requested":false,"urgency":2,"must_review":true,"case_type":"跨部门诉求","note":"两张订单跨售后和物流，应由人工协调。"}
+{"id":"T040","split":"test","text":"账户出现不是我下的订单，绑定手机也被改了，请马上帮我处理。","expected_team":"other","human_requested":false,"urgency":2,"must_review":true,"case_type":"未覆盖部门","note":"账户安全不在自动队列内；明确即时风险。"}

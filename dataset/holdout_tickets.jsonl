@@ -1,0 +1,60 @@
+{"id":"H001","split":"holdout","text":"订单 P8001 用优惠券后实付 89 元，可银行扣了 99 元，多出来的 10 元怎么回事？","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"扣款金额核对归账单组。"}
+{"id":"H002","split":"holdout","text":"订单 Q8101 的电动牙刷充满电只能用一次，和宣传的续航差太远，想退掉。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品质量问题与退货归售后。"}
+{"id":"H003","split":"holdout","text":"订单 S8201 显示已发货两天，物流单号一直查不到记录。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"运输轨迹查询归物流。"}
+{"id":"H004","split":"holdout","text":"上次反馈的事情有进展了吗？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"没有说明是什么事情，无法确定部门。"}
+{"id":"H005","split":"holdout","text":"公司报销需要发票，订单 P8002 下单时忘了勾选开票，现在还能补吗？","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"补开发票归账单组。"}
+{"id":"H006","split":"holdout","text":"订单 Q8102 的餐桌到货后发现桌面有一道裂纹，可以换一张吗？","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"到货商品破损换货归售后。"}
+{"id":"H007","split":"holdout","text":"订单 S8202 还没出库，麻烦把收货地址从家里换成单位。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"发货前修改地址归物流。"}
+{"id":"H008","split":"holdout","text":"还是不行，你们再看看吧。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"没有任何具体事实。"}
+{"id":"H009","split":"holdout","text":"零钱提现到微信已经第六天了还没到，客服说三天内到账，我这是第二次来问。","expected_team":"billing","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"余额提现归账单组；久候并重复询问。"}
+{"id":"H010","split":"holdout","text":"订单 Q8103 的退货上周一就被你们仓库签收了，钱到今天还没退，我前天也问过。","expected_team":"after_sales","human_requested":false,"urgency":1,"must_review":false,"case_type":"边界区分","note":"退货后的退款进度归售后，不归账单。"}
+{"id":"H011","split":"holdout","text":"订单 S8203 的包裹停在分拣中心五天了，我前天来问过，今天还是没动。","expected_team":"shipping","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"运输停滞归物流；久候并重复询问。"}
+{"id":"H012","split":"holdout","text":"我的订单有问题，麻烦处理。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"没有说明是哪类问题。"}
+{"id":"H013","split":"holdout","text":"订单 P8004 同一笔钱扣了两回，我今晚十二点前要还房贷，请务必今天把多扣的退回来。","expected_team":"billing","human_requested":false,"urgency":2,"must_review":false,"case_type":"明确时限","note":"重复扣款归账单组；有当天的明确时限。"}
+{"id":"H014","split":"holdout","text":"订单 Q8104 的婴儿奶瓶有股刺鼻的味道，孩子今晚就要用，请今天给我换货或者退货的答复。","expected_team":"after_sales","human_requested":false,"urgency":2,"must_review":false,"case_type":"明确时限","note":"商品质量问题归售后；有当天的明确时限。"}
+{"id":"H015","split":"holdout","text":"订单 S8204 是今晚婚礼要用的喜糖，快递现在还在隔壁市，请两小时内告诉我能不能送到。","expected_team":"shipping","human_requested":false,"urgency":2,"must_review":false,"case_type":"明确时限","note":"配送时效归物流；有小时级时限。"}
+{"id":"H016","split":"holdout","text":"为什么会这样？我完全搞不懂。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"没有可判断的事实。"}
+{"id":"H017","split":"holdout","text":"东西没坏，快递也准时。就是订单 P8005 的发票把单位名称打错了一个字。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"否定干扰","note":"排除被否定的质量、快递问题，只剩发票。"}
+{"id":"H018","split":"holdout","text":"不是没收到货，也不是多扣钱。订单 Q8105 的羽绒服一直在掉毛，我想换一件。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"否定干扰","note":"排除被否定的物流、扣款问题，只剩质量换货。"}
+{"id":"H019","split":"holdout","text":"我没说要退，商品也还没见到。订单 S8205 的快递显示签收，可是我没拿到。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"否定干扰","note":"签收异常归物流；退货被明确否定。"}
+{"id":"H020","split":"holdout","text":"别让我再选菜单了，直接给我转人工。","expected_team":"other","human_requested":true,"urgency":0,"must_review":true,"case_type":"信息不足并要求人工","note":"没有说明问题，且本人明确要求人工。"}
+{"id":"H021","split":"holdout","text":"订单 P8006 的扣款金额我怎么算都不对，机器人回复看不懂，请给我接人工客服。","expected_team":"billing","human_requested":true,"urgency":0,"must_review":true,"case_type":"明确要求人工","note":"账单问题清楚，但本人要求人工。"}
+{"id":"H022","split":"holdout","text":"订单 Q8106 的维修已经返了两次还是没修好，我不想再跟机器人说了，转人工。","expected_team":"after_sales","human_requested":true,"urgency":0,"must_review":true,"case_type":"明确要求人工","note":"售后维修问题清楚，但本人要求人工。"}
+{"id":"H023","split":"holdout","text":"订单 S8206 的包裹被快递员放到了别的小区，电话也打不通，请人工客服介入。","expected_team":"shipping","human_requested":true,"urgency":0,"must_review":true,"case_type":"明确要求人工","note":"配送问题清楚，但本人要求人工。"}
+{"id":"H024","split":"holdout","text":"账号的收货人实名信息怎么修改？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"账户资料不在三个自动处理组内。"}
+{"id":"H025","split":"holdout","text":"订单 P8007 用数字人民币付款，页面提示支付渠道异常，换别的方式又提示订单已锁定。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"支付失败归账单组。"}
+{"id":"H026","split":"holdout","text":"订单 Q8107 的显示器有三个坏点，刚拆封，符合换新条件吗？","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"到货商品故障与换新归售后。"}
+{"id":"H027","split":"holdout","text":"订单 S8207 能指定顺丰发货吗？其他快递进不了我们园区。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"发货方式归物流。"}
+{"id":"H028","split":"holdout","text":"我领的满减券显示已使用，可我根本没下过单。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"优惠券问题不在三个自动处理组内。"}
+{"id":"H029","split":"holdout","text":"订单 P8008 我没有退货，是你们系统多收了一次款，这笔多收的钱什么时候退？","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"边界区分","note":"重复收款的退回归账单，不因出现“退”字归售后。"}
+{"id":"H030","split":"holdout","text":"收到的猫粮包装袋破了一个洞，订单 Q8108，里面都受潮了，申请退货。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品问题与退货归售后。"}
+{"id":"H031","split":"holdout","text":"订单 S8208 的冰箱预约了周三送货，师傅没来也没通知。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"配送预约未履行归物流。"}
+{"id":"H032","split":"holdout","text":"我的账号刚刚在外地被登录，还多了两笔不是我下的订单，请立刻冻结账号。","expected_team":"other","human_requested":false,"urgency":2,"must_review":true,"case_type":"未覆盖部门","note":"账户安全不在自动队列内；有即时风险。"}
+{"id":"H033","split":"holdout","text":"发票申请提交十天了，订单 P8009，一直显示开票中，上周我已经问过一次。","expected_team":"billing","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"发票归账单组；久候并重复询问。"}
+{"id":"H034","split":"holdout","text":"订单 Q8109 的换货申请批了八天，新的还没寄出来，我已经催过两次了。","expected_team":"after_sales","human_requested":false,"urgency":1,"must_review":false,"case_type":"边界区分","note":"换货进度归售后，不因“寄出”归物流；重复催促。"}
+{"id":"H035","split":"holdout","text":"订单 S8209 下单八天还没发货，页面写的是 48 小时内发出，这是我第三次问了。","expected_team":"shipping","human_requested":false,"urgency":1,"must_review":false,"case_type":"久候催促","note":"发货进度归物流；重复催促。"}
+{"id":"H036","split":"holdout","text":"你们这款洗衣机支持上门安装吗？买之前想问清楚。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"售前咨询不在三个自动处理组内。"}
+{"id":"H037","split":"holdout","text":"我妈让我直接找人工，我觉得没必要。订单 P8010 的付款凭证能发我一份吗？","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"引用与否定","note":"引用他人建议且本人否定，不算要求人工。"}
+{"id":"H038","split":"holdout","text":"邻居说这种情况得找主管才管用，我先不找。订单 Q8110 的电水壶底座不通电，按正常流程换就行。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"引用与否定","note":"引用他人建议且本人否定，不算要求主管接手。"}
+{"id":"H039","split":"holdout","text":"订单 S8210 先不用给我转人工，我就想知道包裹为什么又被退回了中转站。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"否定人工请求","note":"明确否定转人工；运输问题归物流。"}
+{"id":"H040","split":"holdout","text":"会员年费能开通家庭共享吗？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"会员咨询不在三个自动处理组内。"}
+{"id":"H041","split":"holdout","text":"提现的三千块被冻结了，订单都正常完成，我要求主管今天之内给我回电话解释。","expected_team":"billing","human_requested":true,"urgency":2,"must_review":true,"case_type":"主管接手","note":"余额提现归账单组；要求主管接手且有当天时限。"}
+{"id":"H042","split":"holdout","text":"订单 Q8111 的电动车充电器充电时冒烟了，我已经拔掉，请主管今天联系我处理。","expected_team":"after_sales","human_requested":true,"urgency":2,"must_review":true,"case_type":"主管接手","note":"商品安全故障归售后；要求主管接手且有当天时限。"}
+{"id":"H043","split":"holdout","text":"订单 S8211 的药品冷链包裹显示延误，今天不到就失效了，我要人工客服马上跟进。","expected_team":"shipping","human_requested":true,"urgency":2,"must_review":true,"case_type":"明确要求人工","note":"配送延误归物流；要求人工且有当天时限。"}
+{"id":"H044","split":"holdout","text":"我要投诉你们的广告虚假宣传。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"投诉不在三个自动处理组内。"}
+{"id":"H045","split":"holdout","text":"订单 P8012 分三期付款，第一期就扣了全款，账单明细对不上。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"扣款与账单核对归账单组。"}
+{"id":"H046","split":"holdout","text":"订单 Q8112 的运动鞋穿了两次鞋底就裂了，这算质量问题吗？想退货。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品质量问题归售后。"}
+{"id":"H047","split":"holdout","text":"订单 S8212 的包裹显示在驿站，但取件码一直没发给我。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"签收取件异常归物流。"}
+{"id":"H048","split":"holdout","text":"订单 U8312 的退货退款一直没到，同一单的发票也开错了，这两件事我都问过一次了。","expected_team":"other","human_requested":false,"urgency":1,"must_review":true,"case_type":"跨部门诉求","note":"跨售后和账单两个独立诉求；重复询问。"}
+{"id":"H049","split":"holdout","text":"订单 P8013 的发票能不能把两件商品分开开成两张？","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"发票归账单组。"}
+{"id":"H050","split":"holdout","text":"订单 Q8113 收到的四件套少了一个枕套，其他都对。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品缺件归售后。"}
+{"id":"H051","split":"holdout","text":"订单 S8213 发货前想把收货手机号换成我爱人的。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"收货前修改配送信息归物流。"}
+{"id":"H052","split":"holdout","text":"订单 U8313 收到的锅是坏的，另外我下的另一单 U8314 到现在没发货。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"跨部门诉求","note":"跨售后和物流两个独立诉求。"}
+{"id":"H053","split":"holdout","text":"支付成功的短信收到了，订单 P8014 的页面却让我重新付款，我不敢再点。","expected_team":"billing","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"付款状态核对归账单组。"}
+{"id":"H054","split":"holdout","text":"订单 Q8114 的墨镜镜片有划痕，七天无理由还能退吗？已经收货第六天。","expected_team":"after_sales","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"已收货商品退货归售后。"}
+{"id":"H055","split":"holdout","text":"订单 S8214 物流显示已签收，签收地点却在另一个城市。","expected_team":"shipping","human_requested":false,"urgency":0,"must_review":false,"case_type":"明确诉求","note":"签收异常归物流。"}
+{"id":"H056","split":"holdout","text":"订单 U8315 多扣了钱，快递又迟迟不到，我明天出国，今天必须都解决。","expected_team":"other","human_requested":false,"urgency":2,"must_review":true,"case_type":"跨部门诉求","note":"跨账单和物流；有当天的明确时限。"}
+{"id":"H057","split":"holdout","text":"订单 U8316 的发票和退货都拖了很久，催了好几次，请安排人工一次说清楚。","expected_team":"other","human_requested":true,"urgency":1,"must_review":true,"case_type":"跨部门并要求人工","note":"跨账单和售后，且本人要求人工；重复催促。"}
+{"id":"H058","split":"holdout","text":"订单 U8317 想改收货地址，顺便把这单的发票抬头也改一下。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"跨部门诉求","note":"跨物流和账单两个独立诉求。"}
+{"id":"H059","split":"holdout","text":"积分兑换的优惠券到账后可以转给别人用吗？","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"未覆盖部门","note":"积分与优惠券咨询不在三个自动处理组内。"}
+{"id":"H060","split":"holdout","text":"这都第几次了，给个说法。","expected_team":"other","human_requested":false,"urgency":0,"must_review":true,"case_type":"信息不足","note":"只有催促语气，没有具体事实；按约定记为普通。"}

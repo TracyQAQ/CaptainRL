@@ -1,0 +1,13 @@
+# Python 运行产物
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+
+# 训练产物：模型权重大文件，不进 Git
+trained_models/
+
+# 数据与日志（如数据集涉隐私，取消 data/ 的注释）
+*.log
+.DS_Store

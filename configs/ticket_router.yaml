@@ -1,0 +1,63 @@
+# 工单分流场景配置
+# 纯本地模式：所有模型均从本地目录加载，框架不含任何联网下载分支。
+
+name: ticket_router
+
+
+questions:
+  department:
+    type: choice
+    instructions: "这条电商客服消息主要应交给哪个处理组？有多个独立诉求或问题不明确时选 other。"
+    criteria:
+      billing: "账单组：支付失败、重复扣款、发票、余额提现。"
+      after_sales: "售后组：已收货商品的质量问题、退货、换货、退货后的退款进度。"
+      shipping: "物流组：发货、运输、配送、签收异常、收货前修改地址。"
+      other: "综合人工组：账户问题、其他咨询、信息模糊，或者多个部门都需要处理。"
+
+  human_requested:
+    type: noul
+    instructions: "用户是否明确要求转人工客服或主管接手？否定或引用别人要求人工的话不算。"
+    criteria:
+      "false": "用户没有要求人工接手，或者明确说不需要人工。"   # 键必须加引号：YAML 1.1 会把裸的 false 解析成布尔值
+      "true": "用户本人明确要求真人客服、人工客服或主管接手。"
+    labels:
+      "false": "A"
+      "true": "B"
+
+  urgency:
+    type: score
+    instructions: "根据消息里明确写出的事实，给处理紧急程度分级。"
+    criteria:
+      - "普通：一般咨询或正常进度查询，没有明确的紧迫时限。"
+      - "较急：已等待较久、重复催促或影响近期安排。"
+      - "紧急：明确要求今天或几小时内处理，或涉及即时的人身、账户安全风险。"
+
+display_names:
+  billing: 账单组
+  after_sales: 售后组
+  shipping: 物流组
+  other: 综合人工组
+
+label_maps:
+  - { question: department, column: expected_team }
+
+data:
+  paths:
+    - dataset/train_tickets.jsonl
+    - dataset/tickets.jsonl
+    - dataset/holdout_tickets.jsonl
+  format: jsonl
+  id_column: id
+  text_column: text
+  split_column: split
+  train_split: train
+  val_split: val
+  eval_splits: [ demo, dev, test, holdout ]
+
+
+policy_module: trainer.policy.ticket_policy
+policy:
+  threshold: 0.80
+  margin: 0.15
+  human_threshold: 0.65
+  priority_urgency: 1.5

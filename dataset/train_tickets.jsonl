@@ -1,0 +1,200 @@
+{"id": "R001", "split": "train", "text": "订单 L4001 付款时提示银行卡限额，可我的卡额度是够的，麻烦看下原因。", "expected_team": "billing"}
+{"id": "R002", "split": "train", "text": "订单 N5001 的台灯收到后不亮，换了灯泡也不行，申请换货。", "expected_team": "after_sales"}
+{"id": "R003", "split": "train", "text": "订单 M6001 下单五天了还没发货，页面一直是“备货中”。", "expected_team": "shipping"}
+{"id": "R004", "split": "train", "text": "我的账号登录不上了，一直提示密码错误，可密码没改过。", "expected_team": "other"}
+{"id": "R005", "split": "train", "text": "订单 N4002 付了两次款，系统只认了一笔，多付的那笔请原路退回。", "expected_team": "billing"}
+{"id": "R006", "split": "train", "text": "收到的裙子颜色和图片差太多，订单 M5002，我想退货。", "expected_team": "after_sales"}
+{"id": "R007", "split": "train", "text": "快递显示昨天就派送了，可订单 J6002 到现在也没人联系我。", "expected_team": "shipping"}
+{"id": "R008", "split": "train", "text": "之前说的那个问题，现在到底有没有结果？", "expected_team": "other"}
+{"id": "R009", "split": "train", "text": "我需要订单 H4003 的增值税专用发票，现在收到的是普通发票。", "expected_team": "billing"}
+{"id": "R010", "split": "train", "text": "订单 K5003 的退货上周就寄回去了，退款到现在还没消息。", "expected_team": "after_sales"}
+{"id": "R011", "split": "train", "text": "订单 M6003 还没发货，我想把收货地址改到公司。", "expected_team": "shipping"}
+{"id": "R012", "split": "train", "text": "订单 N7003 发票开错了，另外快递也一直没到，两件事一起看看。", "expected_team": "other"}
+{"id": "R013", "split": "train", "text": "余额里的 320 元申请提现三天了，状态一直是处理中。", "expected_team": "billing"}
+{"id": "R014", "split": "train", "text": "水杯用了两天就漏水，订单 L5004，这是质量问题吧，怎么处理？", "expected_team": "after_sales"}
+{"id": "R015", "split": "train", "text": "物流信息停在“已揽收”四天没动，订单 K6004。", "expected_team": "shipping"}
+{"id": "R016", "split": "train", "text": "优惠券明明没过期，为什么结算的时候用不了？", "expected_team": "other"}
+{"id": "R017", "split": "val", "text": "订单 H4005 的发票抬头写成了个人，请改成公司名称重新开。", "expected_team": "billing"}
+{"id": "R018", "split": "val", "text": "订单 K5005 的裤子长了一截，吊牌还没拆，可以换小一号吗？", "expected_team": "after_sales"}
+{"id": "R019", "split": "val", "text": "订单 M6005 显示已签收，但我家里和驿站都没有这个包裹。", "expected_team": "shipping"}
+{"id": "R020", "split": "val", "text": "想咨询一下你们的会员等级是怎么升级的。", "expected_team": "other"}
+{"id": "R021", "split": "train", "text": "用花呗付款的订单 H4006 被扣了两期的钱，但页面只显示一期。", "expected_team": "billing"}
+{"id": "R022", "split": "train", "text": "键盘有三个键按下去没反应，订单 N5006，刚收到第二天就这样。", "expected_team": "after_sales"}
+{"id": "R023", "split": "train", "text": "能不能给订单 N6006 换一家快递？现在这家我们这里不派送。", "expected_team": "shipping"}
+{"id": "R024", "split": "train", "text": "怎么老是这样，能不能认真处理一下？", "expected_team": "other"}
+{"id": "R025", "split": "train", "text": "订单 J4007 支付成功后又收到一条扣款短信，帮我查查是不是重复扣了。", "expected_team": "billing"}
+{"id": "R026", "split": "train", "text": "订单 N5007 我寄回的退货仓库已经签收了，退款什么时候能批下来？", "expected_team": "after_sales"}
+{"id": "R027", "split": "train", "text": "订单 K6007 的包裹被送到了隔壁小区的代收点，我没同意代收。", "expected_team": "shipping"}
+{"id": "R028", "split": "train", "text": "我想把账号绑定的邮箱换掉，在哪里操作？", "expected_team": "other"}
+{"id": "R029", "split": "train", "text": "请问订单 H4008 的电子发票什么时候能开出来？下单时已经勾选了开票。", "expected_team": "billing"}
+{"id": "R030", "split": "train", "text": "收到的书包拉链是坏的，订单 M5008，想申请换一个新的。", "expected_team": "after_sales"}
+{"id": "R031", "split": "train", "text": "请问订单 L6008 大概什么时候能发出？我周末要用。", "expected_team": "shipping"}
+{"id": "R032", "split": "train", "text": "订单 M7008 的商品坏了要退货，同时上一单多扣的钱也还没退给我。", "expected_team": "other"}
+{"id": "R033", "split": "train", "text": "提现到银行卡失败了，钱也没退回余额，提现单号 K4009。", "expected_team": "billing"}
+{"id": "R034", "split": "train", "text": "订单 K5009 的吹风机用了一次就有焦味，我不敢再用了，要求退货。", "expected_team": "after_sales"}
+{"id": "R035", "split": "train", "text": "快递员说地址不详退回去了，订单 M6009，可我的地址写得很完整。", "expected_team": "shipping"}
+{"id": "R036", "split": "train", "text": "这款空调适合多大面积的房间？下单前想了解清楚。", "expected_team": "other"}
+{"id": "R037", "split": "val", "text": "订单 M4010 用了两种支付方式，其中微信那部分显示支付异常。", "expected_team": "billing"}
+{"id": "R038", "split": "val", "text": "换货的新商品已经寄出一周了，订单 J5010，我原来那件早就退回去了。", "expected_team": "after_sales"}
+{"id": "R039", "split": "val", "text": "订单 H6010 分成两个包裹发的，只收到了一个，另一个物流没更新。", "expected_team": "shipping"}
+{"id": "R040", "split": "val", "text": "你好，在吗？有个事想问一下。", "expected_team": "other"}
+{"id": "R041", "split": "train", "text": "我不是要退货，只是订单 H4011 多扣了我 15 块钱运费险，请把多扣的退给我。", "expected_team": "billing"}
+{"id": "R042", "split": "train", "text": "我不是问发票，钱也付过了。订单 J5011 的鞋子开胶了，想走售后。", "expected_team": "after_sales"}
+{"id": "R043", "split": "train", "text": "我不是要退货。订单 J6011 的快递三天没更新了，只想知道包裹在哪。", "expected_team": "shipping"}
+{"id": "R044", "split": "train", "text": "账号被提示存在异常登录，是不是被盗了？", "expected_team": "other"}
+{"id": "R045", "split": "train", "text": "订单 L4012 的发票邮箱填错了，能重新发到新邮箱吗？", "expected_team": "billing"}
+{"id": "R046", "split": "train", "text": "订单 H5012 的手机壳尺寸不对，根本装不上，申请退货退款。", "expected_team": "after_sales"}
+{"id": "R047", "split": "train", "text": "订单 J6012 还在仓库没出库，收货人姓名写错了，请帮我改一下。", "expected_team": "shipping"}
+{"id": "R048", "split": "train", "text": "积分商城里兑换的礼品怎么一直没有记录？", "expected_team": "other"}
+{"id": "R049", "split": "train", "text": "支付页面一直转圈，最后提示超时，但银行那边已经扣钱了，订单 K4013。", "expected_team": "billing"}
+{"id": "R050", "split": "train", "text": "收到的茶具少了一个杯子，订单 L5013，包装是完好的。", "expected_team": "after_sales"}
+{"id": "R051", "split": "train", "text": "物流显示包裹在外地的转运中心来回转了两趟，订单 H6013。", "expected_team": "shipping"}
+{"id": "R052", "split": "train", "text": "订单 N7013 的收货地址要改，另外这单的发票抬头也要换。", "expected_team": "other"}
+{"id": "R053", "split": "train", "text": "订单 H4014 的付款金额和商品标价对不上，多收了 20 元，请核对账单。", "expected_team": "billing"}
+{"id": "R054", "split": "train", "text": "订单 J5014 的退货申请被拒绝了，理由是超过七天，可我是第五天申请的。", "expected_team": "after_sales"}
+{"id": "R055", "split": "train", "text": "订单 M6014 预计昨天送达，今天还没到，能催一下派送吗？", "expected_team": "shipping"}
+{"id": "R056", "split": "train", "text": "我要投诉昨天接待我的客服，态度非常差。", "expected_team": "other"}
+{"id": "R057", "split": "val", "text": "余额提现提示“账户信息不符”，可是银行卡就是我本人的。", "expected_team": "billing"}
+{"id": "R058", "split": "val", "text": "电饭煲内胆涂层掉了一大块，订单 K5015，才用了不到一个月。", "expected_team": "after_sales"}
+{"id": "R059", "split": "val", "text": "包裹签收人不是我，订单 J6015，签收记录上写的是一个陌生名字。", "expected_team": "shipping"}
+{"id": "R060", "split": "val", "text": "还是那个老问题，你们查一下记录就知道了。", "expected_team": "other"}
+{"id": "R061", "split": "train", "text": "上个月的三张订单想合并开一张发票，可以吗？", "expected_team": "billing"}
+{"id": "R062", "split": "train", "text": "订单 J5016 换回来的衣服还是有破洞，能直接给我退掉吗？", "expected_team": "after_sales"}
+{"id": "R063", "split": "train", "text": "订单 M6016 发货后我才发现电话填错了，快递员联系不上我怎么办？", "expected_team": "shipping"}
+{"id": "R064", "split": "train", "text": "怎么注销账号？我不想再用了。", "expected_team": "other"}
+{"id": "R065", "split": "train", "text": "订单 K4017 支付失败了三次，每次都提示风控拦截，我只是正常买东西。", "expected_team": "billing"}
+{"id": "R066", "split": "train", "text": "蓝牙音箱充不进电，订单 H5017，想问一下保修怎么走。", "expected_team": "after_sales"}
+{"id": "R067", "split": "train", "text": "订单 L6017 的发货时间一拖再拖，这是我第三次来问了。", "expected_team": "shipping"}
+{"id": "R068", "split": "train", "text": "这款手机支持双卡吗？详情页没写清楚。", "expected_team": "other"}
+{"id": "R069", "split": "train", "text": "跟物流没关系，货我已经收到了。问题是订单 L4018 的发票一直没开。", "expected_team": "billing"}
+{"id": "R070", "split": "train", "text": "订单 M5018 退货的运费谁出？商品是因为质量问题才退的。", "expected_team": "after_sales"}
+{"id": "R071", "split": "train", "text": "能帮我把订单 J6018 的配送时间改到周六吗？工作日家里没人。", "expected_team": "shipping"}
+{"id": "R072", "split": "train", "text": "订单 M7018 重复扣款了，收到的东西还是破的，想一并解决。", "expected_team": "other"}
+{"id": "R073", "split": "train", "text": "订单 K4019 被扣了两次款，我明天要还信用卡，请今天把多扣的退回来。", "expected_team": "billing"}
+{"id": "R074", "split": "train", "text": "收到的是别的型号，订单 H5019 我买的是 Pro 版，寄来的是普通版，要求换货。", "expected_team": "after_sales"}
+{"id": "R075", "split": "train", "text": "快递显示“派送失败”，订单 N6019，可我一整天都在家。", "expected_team": "shipping"}
+{"id": "R076", "split": "train", "text": "会员到期后积分会清零吗？", "expected_team": "other"}
+{"id": "R077", "split": "val", "text": "提现单 N4020 显示已到账，但我银行卡流水里没有这笔钱。", "expected_team": "billing"}
+{"id": "R078", "split": "val", "text": "订单 M5020 的退款已经显示“退货已入库”三天了，为什么还不打款？", "expected_team": "after_sales"}
+{"id": "R079", "split": "val", "text": "订单 J6020 的物流单号查不到任何信息，是不是填错了？", "expected_team": "shipping"}
+{"id": "R080", "split": "val", "text": "我的问题到现在都没人管，到底要等多久？", "expected_team": "other"}
+{"id": "R081", "split": "train", "text": "订单 K4021 的发票税率好像不对，财务让我来确认一下。", "expected_team": "billing"}
+{"id": "R082", "split": "train", "text": "椅子安装好之后一直晃，订单 H5021，螺丝孔位好像打歪了。", "expected_team": "after_sales"}
+{"id": "R083", "split": "train", "text": "发票和付款都没问题。订单 H6021 就是一直不发货，想问原因。", "expected_team": "shipping"}
+{"id": "R084", "split": "train", "text": "实名认证一直审核不通过，身份证照片拍得很清楚。", "expected_team": "other"}
+{"id": "R085", "split": "train", "text": "用信用卡分期付款的订单 H4022，分期手续费比页面写的高。", "expected_team": "billing"}
+{"id": "R086", "split": "train", "text": "订单 L5022 的毛衣洗了一次就严重缩水，是按标签要求洗的。", "expected_team": "after_sales"}
+{"id": "R087", "split": "train", "text": "订单 J6022 的包裹显示已到驿站，可驿站说没有入库记录。", "expected_team": "shipping"}
+{"id": "R088", "split": "train", "text": "你们平台有没有企业采购的渠道？想批量买一批。", "expected_team": "other"}
+{"id": "R089", "split": "train", "text": "订单 L4023 付款后页面跳转失败，现在显示待支付，可钱已经扣了。", "expected_team": "billing"}
+{"id": "R090", "split": "train", "text": "不用帮我查物流，东西到了。订单 N5023 的屏幕有一条亮线，申请换新。", "expected_team": "after_sales"}
+{"id": "R091", "split": "train", "text": "我搬家了，订单 L6023 还没发，请把地址改成新家的。", "expected_team": "shipping"}
+{"id": "R092", "split": "train", "text": "帮我处理一下吧，拜托了。", "expected_team": "other"}
+{"id": "R093", "split": "train", "text": "发票上的商品名称写得太笼统，订单 H4024，报销通不过，请重开明细发票。", "expected_team": "billing"}
+{"id": "R094", "split": "train", "text": "订单 L5024 退回去的两件商品只退了一件的钱，另一件的退款呢？", "expected_team": "after_sales"}
+{"id": "R095", "split": "train", "text": "订单 M6024 是送人的生日礼物，后天要用，快递今天能发出吗？", "expected_team": "shipping"}
+{"id": "R096", "split": "train", "text": "订单 N7024 的快递丢了，我想直接退款，同时把发票也作废掉。", "expected_team": "other"}
+{"id": "R097", "split": "val", "text": "余额里的钱为什么不能全部提现？只让我提一部分。", "expected_team": "billing"}
+{"id": "R098", "split": "val", "text": "保温杯不保温，订单 N5025，早上灌的热水中午就凉了，想退。", "expected_team": "after_sales"}
+{"id": "R099", "split": "val", "text": "物流显示包裹“疑似丢失”，订单 K6025，接下来怎么处理？", "expected_team": "shipping"}
+{"id": "R100", "split": "val", "text": "新人优惠券领取后在卡包里看不到。", "expected_team": "other"}
+{"id": "R101", "split": "train", "text": "订单 H4026 支付时优惠没生效，按原价扣的款，请把差额退给我。", "expected_team": "billing"}
+{"id": "R102", "split": "train", "text": "订单 M5026 的手表走时不准，一天慢十几分钟，申请维修或者换货。", "expected_team": "after_sales"}
+{"id": "R103", "split": "train", "text": "订单 J6026 的快递被放在楼下货架就显示签收了，现在找不到了。", "expected_team": "shipping"}
+{"id": "R104", "split": "train", "text": "账号的手机号换了，旧号码已经注销，收不到验证码。", "expected_team": "other"}
+{"id": "R105", "split": "train", "text": "请转人工，我要查订单 M4027 为什么同一笔钱被扣了三次。", "expected_team": "billing"}
+{"id": "R106", "split": "train", "text": "请转人工客服，订单 J5027 的换货已经拖了两周，我要一个明确说法。", "expected_team": "after_sales"}
+{"id": "R107", "split": "train", "text": "请转人工，订单 N6027 的包裹卡在海关一个星期了，我需要有人跟进。", "expected_team": "shipping"}
+{"id": "R108", "split": "train", "text": "这双鞋有没有 44 码？页面上只显示到 43。", "expected_team": "other"}
+{"id": "R109", "split": "train", "text": "订单 L4028 需要补开一张纸质发票寄到公司，怎么申请？", "expected_team": "billing"}
+{"id": "R110", "split": "train", "text": "收到的面霜已经过期了，订单 L5028，生产日期是三年前。", "expected_team": "after_sales"}
+{"id": "R111", "split": "train", "text": "订单 L6028 发货地显示是外省，页面写的是本地仓发货，多久能到？", "expected_team": "shipping"}
+{"id": "R112", "split": "train", "text": "上次说会给我回电话，一直没人打过来。", "expected_team": "other"}
+{"id": "R113", "split": "train", "text": "我的提现申请被驳回了，理由写的是“信息待核验”，需要我补什么材料？", "expected_team": "billing"}
+{"id": "R114", "split": "train", "text": "订单 J5029 的退货快递单号我填错了，现在售后进度卡住了。", "expected_team": "after_sales"}
+{"id": "R115", "split": "train", "text": "配送员把订单 L6029 送到了我旧地址，我下单时填的明明是新地址。", "expected_team": "shipping"}
+{"id": "R116", "split": "train", "text": "我想给你们提个建议，App 的搜索功能太难用了。", "expected_team": "other"}
+{"id": "R117", "split": "val", "text": "订单 L4030 用银行卡支付显示成功，但商家说没收到款。", "expected_team": "billing"}
+{"id": "R118", "split": "val", "text": "耳机右边有电流声，订单 J5030，签收才三天，想换一副。", "expected_team": "after_sales"}
+{"id": "R119", "split": "val", "text": "订单 L6030 的快递显示“收件人拒收”，可我根本没见到快递员。", "expected_team": "shipping"}
+{"id": "R120", "split": "val", "text": "订单 H7030 的耳机坏了要换，另外新买的 K7031 一直不发货。", "expected_team": "other"}
+{"id": "R121", "split": "train", "text": "同事建议我直接申请退货，但我不退。我只想知道订单 H4031 的发票为什么是作废状态。", "expected_team": "billing"}
+{"id": "R122", "split": "train", "text": "朋友说让我去查支付记录，其实付款没问题。订单 N5031 的锅收到时把手就是断的。", "expected_team": "after_sales"}
+{"id": "R123", "split": "train", "text": "同事说可能要申请退款，我不退。我只想让订单 L6031 尽快发货。", "expected_team": "shipping"}
+{"id": "R124", "split": "train", "text": "会员自动续费怎么关闭？我找不到入口。", "expected_team": "other"}
+{"id": "R125", "split": "train", "text": "支付密码输对了还是提示支付失败，订单 J4032 试了好几次。", "expected_team": "billing"}
+{"id": "R126", "split": "train", "text": "订单 N5032 的鞋垫和描述的材质不一样，申请退货。", "expected_team": "after_sales"}
+{"id": "R127", "split": "train", "text": "订单 M6032 已经出库两天，物流还是没有揽收记录。", "expected_team": "shipping"}
+{"id": "R128", "split": "train", "text": "这个情况你们以前遇到过吗？应该怎么办？", "expected_team": "other"}
+{"id": "R129", "split": "train", "text": "订单 L4033 的扣款记录出现了两条完全一样的，间隔只有几秒。", "expected_team": "billing"}
+{"id": "R130", "split": "train", "text": "换货寄来的还是错的尺码，订单 J5033，这已经是第二次了。", "expected_team": "after_sales"}
+{"id": "R131", "split": "train", "text": "大件家具订单 K6033 能预约送货上门的具体时间吗？", "expected_team": "shipping"}
+{"id": "R132", "split": "train", "text": "我的账号里多了一个陌生的收货地址，不是我添加的。", "expected_team": "other"}
+{"id": "R133", "split": "train", "text": "发票已经收到，但金额比我实付的少了 30 元，订单 M4034。", "expected_team": "billing"}
+{"id": "R134", "split": "train", "text": "订单 H5034 的充电宝鼓包了，我已经停止使用，请尽快安排退换。", "expected_team": "after_sales"}
+{"id": "R135", "split": "train", "text": "订单 M6034 的包裹在派送途中显示“异常件”，这是什么情况？", "expected_team": "shipping"}
+{"id": "R136", "split": "train", "text": "双十一的满减活动具体规则是什么？", "expected_team": "other"}
+{"id": "R137", "split": "val", "text": "提现手续费是怎么算的？我提 500 元扣了 5 元，规则里没写。", "expected_team": "billing"}
+{"id": "R138", "split": "val", "text": "收到的玩具缺少说明书和两个配件，订单 M5035，孩子没法玩。", "expected_team": "after_sales"}
+{"id": "R139", "split": "val", "text": "快递今天下午三点前必须到，订单 L6035 里是会议资料，请确认能否送达。", "expected_team": "shipping"}
+{"id": "R140", "split": "val", "text": "东西有问题，你们看着办吧。", "expected_team": "other"}
+{"id": "R141", "split": "train", "text": "订单 N4036 的付款凭证在哪里下载？公司报销要用。", "expected_team": "billing"}
+{"id": "R142", "split": "train", "text": "订单 M5036 退货审核通过五天了，退款状态还停在“处理中”，我问过一次了。", "expected_team": "after_sales"}
+{"id": "R143", "split": "train", "text": "订单 L6036 还没发出，我想把两个包裹合并成一个地址收货。", "expected_team": "shipping"}
+{"id": "R144", "split": "train", "text": "订单 L7036 付款失败好几次，而且之前那单的退货也没人处理。", "expected_team": "other"}
+{"id": "R145", "split": "train", "text": "微信支付扣款成功，可订单 K4037 被系统自动取消了，钱还没退回来。", "expected_team": "billing"}
+{"id": "R146", "split": "train", "text": "床单有明显的污渍，订单 L5037，像是被人用过的，要求退货。", "expected_team": "after_sales"}
+{"id": "R147", "split": "train", "text": "物流显示已经到我们镇上三天了，订单 L6037，就是不给派送。", "expected_team": "shipping"}
+{"id": "R148", "split": "train", "text": "生日礼券什么时候发放？我这个月生日。", "expected_team": "other"}
+{"id": "R149", "split": "train", "text": "订单 N4038 开的发票公司税号少了一位，麻烦更正。", "expected_team": "billing"}
+{"id": "R150", "split": "train", "text": "订单 N5038 的榨汁机转了几秒就自动停，今天能给我一个换货方案吗？", "expected_team": "after_sales"}
+{"id": "R151", "split": "train", "text": "订单 N6038 的签收照片拍的不是我家门口。", "expected_team": "shipping"}
+{"id": "R152", "split": "train", "text": "为什么我的账号被限制下单了？我没有违规操作。", "expected_team": "other"}
+{"id": "R153", "split": "train", "text": "余额提现一直提示“今日次数已达上限”，可我今天还没提过。", "expected_team": "billing"}
+{"id": "R154", "split": "train", "text": "眼镜框一戴就断了，订单 L5039，这种情况能退吗？", "expected_team": "after_sales"}
+{"id": "R155", "split": "train", "text": "下单时选了次日达，订单 K6039 现在第三天了还在路上。", "expected_team": "shipping"}
+{"id": "R156", "split": "train", "text": "请转人工，我说不清楚，需要有人直接跟我沟通。", "expected_team": "other"}
+{"id": "R157", "split": "val", "text": "订单 M4040 我明明只买了一件，却被扣了两件的钱。", "expected_team": "billing"}
+{"id": "R158", "split": "val", "text": "订单 M5040 的衣服想换个颜色，还没穿过，吊牌都在。", "expected_team": "after_sales"}
+{"id": "R159", "split": "val", "text": "订单 K6040 发的是平邮吗？为什么查不到任何运输轨迹？", "expected_team": "shipping"}
+{"id": "R160", "split": "val", "text": "你们的线下门店支持用线上优惠券吗？", "expected_team": "other"}
+{"id": "R161", "split": "train", "text": "这笔扣款我完全没印象，账单显示是订单 K4041，请帮我核实这笔付款。", "expected_team": "billing"}
+{"id": "R162", "split": "train", "text": "商品收到一周后发现内部零件松动，订单 L5041，还在退换期内吗？", "expected_team": "after_sales"}
+{"id": "R163", "split": "train", "text": "不涉及商品质量，东西还没到手。订单 M6041 的快递显示被退回发件地了。", "expected_team": "shipping"}
+{"id": "R164", "split": "train", "text": "一直没有回复，我都问了好几遍了。", "expected_team": "other"}
+{"id": "R165", "split": "train", "text": "订单 M4042 发票申请提交半个月了还没开，我已经催了两回。", "expected_team": "billing"}
+{"id": "R166", "split": "train", "text": "订单 J5042 我申请的是换货，系统却给我走了退货流程，请帮我改回来。", "expected_team": "after_sales"}
+{"id": "R167", "split": "train", "text": "订单 J6042 的收货地址少写了门牌号，包裹还没发出，请补上。", "expected_team": "shipping"}
+{"id": "R168", "split": "train", "text": "订单 L7042 的物流停了好几天，这单的发票也还没开，请一起处理。", "expected_team": "other"}
+{"id": "R169", "split": "train", "text": "用储蓄卡付款时提示“交易受限”，换信用卡也一样，订单 K4043。", "expected_team": "billing"}
+{"id": "R170", "split": "train", "text": "跟快递没关系，是东西本身的问题。订单 M5043 的雨伞撑开就散架了。", "expected_team": "after_sales"}
+{"id": "R171", "split": "train", "text": "快递说要我自己去十公里外的网点取，订单 M6043 页面写的是送货上门。", "expected_team": "shipping"}
+{"id": "R172", "split": "train", "text": "想咨询下以旧换新活动怎么参加。", "expected_team": "other"}
+{"id": "R173", "split": "train", "text": "提现单 M4044 被退回余额了，原因没写清楚，想知道为什么。", "expected_team": "billing"}
+{"id": "R174", "split": "train", "text": "订单 K5044 的退货已经被仓库签收十天，退款还是没有，我已经催了三次。", "expected_team": "after_sales"}
+{"id": "R175", "split": "train", "text": "订单 H6044 下单一周一直显示“待揽收”，我已经催过两次。", "expected_team": "shipping"}
+{"id": "R176", "split": "train", "text": "我的积分突然少了两千，没有任何兑换记录。", "expected_team": "other"}
+{"id": "R177", "split": "val", "text": "不用查快递，包裹早到了。订单 H4045 的发票内容需要从“办公用品”改成具体品名。", "expected_team": "billing"}
+{"id": "R178", "split": "val", "text": "投影仪开机后画面一直闪，订单 L5045，想让售后看看是修还是换。", "expected_team": "after_sales"}
+{"id": "R179", "split": "val", "text": "包裹外箱显示已签收，订单 K6045，但快递柜里没有取件码也没有包裹。", "expected_team": "shipping"}
+{"id": "R180", "split": "val", "text": "这个能不能帮我弄一下？挺急的。", "expected_team": "other"}
+{"id": "R181", "split": "train", "text": "订单 K4046 预付的定金被扣了两次，尾款还没付，请先把多扣的定金退回。", "expected_team": "billing"}
+{"id": "R182", "split": "train", "text": "订单 K5046 的沙发套尺寸买大了，拆过包装但没用，还能换吗？", "expected_team": "after_sales"}
+{"id": "R183", "split": "train", "text": "订单 M6046 发货前能加急处理吗？我愿意换成更快的快递。", "expected_team": "shipping"}
+{"id": "R184", "split": "train", "text": "两个账号可以合并成一个吗？我注册重了。", "expected_team": "other"}
+{"id": "R185", "split": "train", "text": "支付时提示“订单金额有变化”，然后多扣了我几块钱，订单 M4047。", "expected_team": "billing"}
+{"id": "R186", "split": "train", "text": "收到的护肤品封口是开的，订单 H5047，不敢用，申请退货。", "expected_team": "after_sales"}
+{"id": "R187", "split": "train", "text": "物流信息显示包裹被转给了另一家快递公司，订单 N6047，新单号是多少？", "expected_team": "shipping"}
+{"id": "R188", "split": "train", "text": "订单 H7047 收到的商品少配件要补发，另外这单多收的运费也要退。", "expected_team": "other"}
+{"id": "R189", "split": "train", "text": "订单 J4048 的电子发票打不开，提示文件已损坏，请重新发送。", "expected_team": "billing"}
+{"id": "R190", "split": "train", "text": "订单 M5048 维修寄回来之后问题还在，按键还是失灵。", "expected_team": "after_sales"}
+{"id": "R191", "split": "train", "text": "订单 L6048 的配送范围不包括我们村吗？快递停在县城不动了。", "expected_team": "shipping"}
+{"id": "R192", "split": "train", "text": "你们的客服电话是多少？线上说不明白。", "expected_team": "other"}
+{"id": "R193", "split": "train", "text": "我想知道余额提现一般几个工作日到账，这次已经等了五天。", "expected_team": "billing"}
+{"id": "R194", "split": "train", "text": "行李箱的轮子第一次用就掉了，订单 J5049，我明天出差，请今天回复处理办法。", "expected_team": "after_sales"}
+{"id": "R195", "split": "train", "text": "订单 H6049 明天一早我就出门了，请今天之内确认包裹到底能不能送到。", "expected_team": "shipping"}
+{"id": "R196", "split": "train", "text": "这件衣服的面料成分是什么？洗的时候要注意什么？", "expected_team": "other"}
+{"id": "R197", "split": "val", "text": "订单 L4050 付款成功却没有生成支付记录，我担心钱白扣了。", "expected_team": "billing"}
+{"id": "R198", "split": "val", "text": "订单 M5050 的退货被仓库拒收了，说是缺少配件，可我寄回时配件齐全。", "expected_team": "after_sales"}
+{"id": "R199", "split": "val", "text": "订单 H6050 的快递被别人冒领了，驿站监控能看到，请物流核实。", "expected_team": "shipping"}
+{"id": "R200", "split": "val", "text": "到底行不行，给个准话。", "expected_team": "other"}

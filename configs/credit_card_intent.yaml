@@ -1,0 +1,43 @@
+# 信用卡客服意图分类场景配置
+# 纯本地模式；故意不配置 policy_module，predict 时自动回退 PassthroughPolicy。
+
+name: credit_card_intent
+
+questions:
+  intent:
+    type: choice
+    instructions: "这条信用卡客服消息的主要意图是什么？消息涉及多个意图或与信用卡业务无关时选 other。"
+    criteria:
+      apply: "办卡与额度：申请办卡、查询办卡条件、提升额度。"
+      repay: "还款与账单：自动还款、分期、最低还款、账单日与还款日。"
+      card_lost: "卡片安全：挂失、冻结、补换卡、可疑盗刷、吞卡。"
+      points: "积分与权益：积分兑换、有效期、年费、卡权益、返现活动。"
+      other: "其他：与信用卡业务无关的咨询、多意图混杂或信息不明确。"
+
+label_maps:
+  - { question: intent, column: intent_label }
+
+display_names: # 报表/summary 的显示名；不想填就写 display_names: {}
+  apply: 办卡与额度
+  repay: 还款与账单
+  card_lost: 卡片安全
+  points: 积分与权益
+  other: 其他
+policy_module: trainer.policy.credit_card_policy
+policy:
+  min_confidence: 0.60     # 常规意图的置信度门槛
+  safety_threshold: 0.30   # 资金安全类意图的降门槛（漏报代价高，故低于常规门槛）
+
+
+
+data:
+  paths:
+    - dataset/credit_card_intent.jsonl
+  format: jsonl
+  id_column: id
+  text_column: text
+  split_column: split
+  train_split: train
+  val_split: val
+  eval_splits: [ test ]
+

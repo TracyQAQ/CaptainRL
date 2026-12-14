@@ -35,16 +35,21 @@
 CaptainRL/
 ├── trainer/
 │   ├── main.py               # CLI 入口（train / predict 子命令）
-│   ├── utils.py              # 配置加载、路径解析、数据读写
+│   ├── utils.py              # 配置加载、路径解析、数据读写；QuestionSpec / normalize_label
 │   ├── training/
+│   │   ├── runner.py         # 训练编排：环境初始化 → 数据切分 → 调用 RLCD → 写 run manifest
 │   │   └── rlcd.py           # RLCD 训练循环、快照管理、温度校准
+│   ├── inference/
+│   │   └── backend.py        # LayaBackend：纯本地推理封装（checkpoint 校验、计时、版本元数据）
+│   ├── eval/
+│   │   └── metrics.py        # 评测：@metric / @extractor 注册表 + 离线评测入口
 │   └── policy/
 │       ├── base.py           # Policy 协议与动态加载入口 load_policy
 │       ├── ticket_policy.py       # 工单路由场景策略
 │       └── credit_card_policy.py  # 信用卡意图场景策略
 ├── configs/                  # 场景配置（YAML）
 ├── data/                     # 数据集
-├── trained_models/           # 训练产物（不进版本库）
+├── trained_models/           # 训练产物
 └── README.md
 ```
 
@@ -59,7 +64,7 @@ CaptainRL/
 python -m trainer.main train --config configs/ticket_router.yaml --tag v1
 ```
 
-一次典型运行的日志：
+训练运行日志样例：
 
 ```
 INFO trainer: 训练 160 条 / 验证 40 条
@@ -157,13 +162,6 @@ trained_models/ticket_router-v1/
 4. **分层纪律**：`decide` 是纯函数（无 I/O、无状态），返回值带可审计的 `reason` 与 `score`；行业词汇只住在场景 policy，框架层保持中立。
 
 实现范例：`trainer/policy/ticket_policy.py`（区分度门槛 + 队列路由）、`trainer/policy/credit_card_policy.py`（非对称安全门槛 + 紧急转接）。
-
-## 项目约定
-
-- **从项目根以 `-m` 启动**：`python -m trainer.main ...`。直接运行 `python trainer\main.py` 会因绝对导入找不到包而报 `ModuleNotFoundError`；
-- **相对路径按项目根解析**（`utils.resolve`），与终端当前目录无关；落盘的 manifest 记录解析后的绝对路径，保证可复现；
-- **阈值只进 YAML，不进代码**；调阈值只需改配置 + 重跑 predict，无需重新训练；
-- **训练产物不入版本库**：`trained_models/` 已在 `.gitignore` 中（模型权重超过 GitHub 单文件上限）。
 
 ## License
 This project is licensed under the MIT License.

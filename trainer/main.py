@@ -146,7 +146,7 @@ def cmd_predict(args) -> int:
 def _add_common(sp: argparse.ArgumentParser) -> None:
     """train/predict 共用全部标量旗标（RLCD 超参也在内：predict 携带但不消费，
     这样 TrainSpec 的 required 字段在任何子命令下都有值，无需配置层兜底）。"""
-    sp.add_argument("--config", default="configs/credit_card_intent.yaml",
+    sp.add_argument("--config", default="configs/ticket_router.yaml",
                     help="YAML 配置：name/questions/label_maps/display_names/data/policy_module/policy")
     # ---- 顶层 ----
     sp.add_argument("--model-root", default="trained_models", help="模型保存根目录")
@@ -161,7 +161,7 @@ def _add_common(sp: argparse.ArgumentParser) -> None:
     sp.add_argument("--head-lr", type=float, default=1e-4, help="头学习率")
     sp.add_argument("--limit", type=int, default=0, help="只取前 N 条样本（0 = 全量；仅 train 消费）")
 
-    # ---- RLCD 超参
+    # ---- RLCD 超参 ----
     sp.add_argument("--group-size", type=int, default=4, metavar="N", help="组内噪声探索组大小（≥2）")
     sp.add_argument("--sigma-start", type=float, default=0.4, help="噪声尺度退火起点")
     sp.add_argument("--sigma-end", type=float, default=0.1, help="噪声尺度退火终点")
@@ -172,14 +172,14 @@ def _add_common(sp: argparse.ArgumentParser) -> None:
     sp.add_argument("--calib-chunk", type=int, default=16, help="校准前向批大小")
     sp.add_argument("--seed-calib", type=int, default=20260922, help="校准集划分种子")
 
-    # ---- 阶段快照（
+    # ---- 阶段快照 ----
     sp.add_argument("--save-every-steps", type=int, default=0,
                     help="每 N 次参数更新保存一份步级快照；0 = 只在每轮 epoch 末保存")
     sp.add_argument("--save-total-limit", type=int, default=0,
                     help="最多保留的阶段快照份数（按全局步数轮转，旧的先删）")
 
     # ---- model ----
-    sp.add_argument("--base-model", default="D:\\PycharmProjects\\Laya_demo\\laya-multilingual",
+    sp.add_argument("--base-model", default="D:/PycharmProjects/laya-train/laya-multilingual",
                     help="本地基础模型目录（含 rl_agent_config.json）")
     sp.add_argument("--lang", default="zh", help="语言")
     sp.add_argument("--max-len", type=int, default=1024, help="主序列最大长度")

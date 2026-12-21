@@ -72,7 +72,7 @@ def cmd_train(args) -> int:
     base = cfg.model.base_model
     if not base.is_dir() or not (base / "rl_agent_config.json").is_file():
         raise ValueError(f"base_model 必须是完整的本地 Laya 目录（含 rl_agent_config.json）：{base}")
-    from trainer.training.runner import train
+    from trainer.core.runner import train
     train(cfg, tag=args.tag)
     return 0
 

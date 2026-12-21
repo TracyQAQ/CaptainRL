@@ -12,7 +12,7 @@ from datetime import datetime
 from pathlib import Path
 
 from trainer.utils import ProjectConfig, read_dataset
-from trainer.training.rlcd import train_rlcd
+from trainer.core.rlcd import train_rlcd
 
 log = logging.getLogger("trainer")
 

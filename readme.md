@@ -22,7 +22,7 @@ CaptainRL/
 ├── trainer/
 │   ├── main.py                # CLI 入口（train / predict 子命令）
 │   ├── utils.py               # 配置加载、路径解析、数据读写；QuestionSpec / normalize_label
-│   ├── training/
+│   ├── core/
 │   │   ├── runner.py          # 训练编排：环境初始化 → 数据切分 → 调用 RLCD → 写 run manifest
 │   │   └── rlcd.py            # RLCD 训练循环、快照管理、温度校准
 │   ├── inference/

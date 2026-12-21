@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 venv/
 .idea/
+.vscode/
 
 # 训练产物：模型权重大文件，不进 Git
 trained_models/

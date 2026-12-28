@@ -109,7 +109,7 @@ def cmd_predict(args) -> int:
         raw, ms, error = None, None, None
         try:
             raw, ms = backend.predict(row[d.text_column])
-            json.dumps(raw, allow_nan=False)  # NaN 等异常不能进入落盘 JSON
+            json.dumps(raw, allow_nan=False)
         except Exception as exc:
             error = f"{type(exc).__name__}: {exc}"
         records.append({"row": row, "model_output": raw, "predict_ms": ms, "error": error,

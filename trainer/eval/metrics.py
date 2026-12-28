@@ -11,8 +11,8 @@ from trainer.utils import QuestionSpec, normalize_label
 # 指标注册表：qtype -> 指标函数，签名 fn(pairs) -> dict
 Registry: dict[str, Callable] = {}
 # 预测提取注册表：qtype -> 从模型原始输出中提取预测值的函数
-# 签名 fn(answers: dict, q: QuestionSpec) -> str | None
-# 返回规范化后的预测字符串；无法得到有效预测时返回 None（计入 invalid_rate）。
+# 签名 fn(answers: dict, q: QuestionSpec) -> str | float | None
+# 无法得到有效预测时返回 None（计入 invalid_rate）。
 Extractors: dict[str, Callable] = {}
 
 
@@ -44,25 +44,28 @@ def _choice_pred(ans: dict, q: QuestionSpec) -> str | None:
 
 @extractor("noul")
 def _noul_pred(ans: dict, q: QuestionSpec) -> str | None:
-    """noul 输出是 [0,1] 浮点概率；缺失、非数值、NaN 一律视为无效。"""
+    """noul 输出是 [0,1] 浮点概率；缺失、非数值、NaN 或越界一律视为无效。"""
     value = ans.get("noul")
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         return None
-    if not math.isfinite(value):
+    if not math.isfinite(value) or not (0.0 <= value <= 1.0):
         return None
     return "true" if value >= 0.5 else "false"
 
 
 @extractor("score")
-def _score_pred(ans: dict, q: QuestionSpec) -> str | None:
-    """score 输出是数值等级；越界或非有限视为无效。"""
+def _score_pred(ans: dict, q: QuestionSpec) -> float | None:
+    """score 输出为连续期望等级；校验有限性与 [0, len(criteria)-1] 范围，保留浮点值。"""
+    if ans.get("type") != "score":
+        return None
     value = ans.get("score")
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         return None
-    if not math.isfinite(value):
+    val = float(value)
+    max_level = float(len(q.criteria) - 1)
+    if not math.isfinite(val) or not (0.0 <= val <= max_level):
         return None
-    level = int(value)
-    return str(level) if 0 <= level < len(q.criteria) else None
+    return val
 
 
 # ================================================================ 统计工具
@@ -81,6 +84,16 @@ def _invalid_rate(pairs: list[tuple]) -> float | None:
 def _missing_gold_rate(pairs: list[tuple]) -> float | None:
     """标注缺失（或无法规范化到答案域）的比例。"""
     return round(sum(e is None for e, _ in pairs) / len(pairs), 4) if pairs else None
+
+
+def _to_float_or_none(val) -> float | None:
+    if val is None or isinstance(val, bool):
+        return None
+    try:
+        num = float(val)
+    except (TypeError, ValueError):
+        return None
+    return num if math.isfinite(num) else None
 
 
 # ================================================================ 指标实现
@@ -123,11 +136,18 @@ def noul_metrics(pairs: list[tuple]) -> dict:
 
 @metric("score")
 def score_metrics(pairs: list[tuple]) -> dict:
-    """gold/pred 均为 normalize 后的整数字符串；MAE + 严格命中率。"""
-    labeled = [(int(e), int(p)) for e, p in _labeled(pairs)]
+    """gold 为规范化等级标签，pred 为连续期望浮点值；计算连续 MAE 与四舍五入命中率。"""
+    numeric_pairs: list[tuple[float, float]] = []
+    for gold, pred in _labeled(pairs):
+        g = _to_float_or_none(gold)
+        p = _to_float_or_none(pred)
+        if g is not None and p is not None:
+            numeric_pairs.append((g, p))
+
+    n = len(numeric_pairs)
     return {
-        "mae": round(mean(abs(e - p) for e, p in labeled), 4) if labeled else None,
-        "exact_accuracy": round(sum(e == p for e, p in labeled) / len(labeled), 4) if labeled else None,
+        "mae": round(mean(abs(g - p) for g, p in numeric_pairs), 4) if n else None,
+        "rounded_accuracy": round(sum(round(p) == round(g) for g, p in numeric_pairs) / n, 4) if n else None,
         "invalid_rate": _invalid_rate(pairs),
         "missing_gold_rate": _missing_gold_rate(pairs),
     }

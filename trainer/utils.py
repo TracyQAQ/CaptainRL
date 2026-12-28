@@ -69,6 +69,8 @@ class QuestionSpec(BaseModel):
 def normalize_label(raw, q: QuestionSpec) -> str | None:
     """把任意原始标签规范化到问题的答案域；失败返回 None。"""
     if q.type == "choice":
+        if raw is None or isinstance(raw, bool):
+            return None
         s = str(raw).strip()
         return s if s in q.value_domain() else None
     if q.type == "noul":
@@ -77,7 +79,9 @@ def normalize_label(raw, q: QuestionSpec) -> str | None:
         s = str(raw).strip().lower()
         return {"1": "true", "0": "false", "是": "true", "否": "false"}.get(
             s, s if s in ("true", "false") else None)
-    try:  # score
+    if isinstance(raw, bool):
+        return None
+    try:
         v = int(raw)
     except (TypeError, ValueError):
         return None
@@ -102,7 +106,7 @@ class DataSpec(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     paths: list[Path] = Field(default_factory=list)
-    path: Path | None = None  # 单文件便捷写法，会合并进 paths
+    path: Path | None = None
     format: Literal["jsonl", "csv", "parquet"] = "jsonl"
     id_column: str = "id"
     text_column: str = "text"

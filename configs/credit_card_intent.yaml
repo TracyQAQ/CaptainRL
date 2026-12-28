@@ -1,5 +1,5 @@
 # 信用卡客服意图分类场景配置
-# 纯本地模式；故意不配置 policy_module，predict 时自动回退 PassthroughPolicy。
+# 纯本地模式；覆盖 choice (intent) + noul (human_requested) + score (urgency) 三类题型。
 
 name: credit_card_intent
 
@@ -14,21 +14,42 @@ questions:
       points: "积分与权益：积分兑换、有效期、年费、卡权益、返现活动。"
       other: "其他：与信用卡业务无关的咨询、多意图混杂或信息不明确。"
 
+  human_requested:
+    type: noul
+    instructions: "用户是否明确要求转人工客服或主管接手？否定或引用别人要求人工的话不算。"
+    criteria:
+      "false": "用户没有要求人工接手，或者明确说不需要人工。"
+      "true": "用户本人明确要求真人客服、人工客服或主管接手。"
+    labels:
+      "false": "A"
+      "true": "B"
+
+  urgency:
+    type: score
+    instructions: "根据消息里明确写出的事实，给处理紧急程度分级。"
+    criteria:
+      - "普通：一般咨询、规则了解或正常进度查询，没有明确的紧迫时限或即时资金风险。"
+      - "较急：已等待较久、重复催促、即将影响还款/用卡或涉及待核实的异常。"
+      - "紧急：明确要求今天/立刻处理，或涉及即时盗刷、丢卡、吞卡、信息泄露等资金安全风险。"
+
 label_maps:
   - { question: intent, column: intent_label }
+  - { question: human_requested, column: human_requested }
+  - { question: urgency, column: urgency }
 
-display_names: # 报表/summary 的显示名；不想填就写 display_names: {}
+display_names:
   apply: 办卡与额度
   repay: 还款与账单
   card_lost: 卡片安全
   points: 积分与权益
   other: 其他
+
 policy_module: trainer.policy.credit_card_policy
 policy:
-  min_confidence: 0.60     # 常规意图的置信度门槛
-  safety_threshold: 0.30   # 资金安全类意图的降门槛（漏报代价高，故低于常规门槛）
-
-
+  min_confidence: 0.60      # 常规意图的置信度门槛
+  safety_threshold: 0.30    # 资金安全类意图的降门槛（漏报代价高，故低于常规门槛）
+  human_threshold: 0.65     # “要求人工”概率达到它 → 转人工
+  priority_urgency: 1.5     # 紧急程度 ≥ 它 → 优先查看
 
 data:
   paths:
@@ -40,4 +61,3 @@ data:
   train_split: train
   val_split: val
   eval_splits: [ test ]
-

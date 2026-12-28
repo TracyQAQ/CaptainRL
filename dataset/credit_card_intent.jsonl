@@ -1,200 +1,300 @@
-{"id": "ci-0000", "text": "请问账单日是几号？我想把还款日改一下。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0001", "text": "麻烦问下，我想申请一张白金卡，需要准备哪些材料？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0002", "text": "麻烦问下，第一次办信用卡，金卡的申请条件是什么？？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0003", "text": "你好，我想问下，我的积分快过期了，能兑换些什么？", "intent_label": "points", "split": "train"}
-{"id": "ci-0004", "text": "怀疑卡片信息泄露了，帮我补换一张新卡？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0005", "text": "您好，有没有刷卡返现的活动？积分是怎么累积的？？", "intent_label": "points", "split": "train"}
-{"id": "ci-0006", "text": "我想申请一张超市联名卡，需要准备哪些材料？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0007", "text": "麻烦问下，刚还完款，怎么确认已经到账？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0008", "text": "信用卡额度只有20000，申请调额的流程是什么？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0009", "text": "你好，我想问下，还了最低还款之后，剩下的部分利息怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0010", "text": "你好，我想问下，还了最低还款之后，剩下的部分利息怎么算？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0011", "text": "您好，还了最低还款之后，剩下的部分利息怎么算？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0012", "text": "还了最低还款之后，剩下的部分利息怎么算？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0013", "text": "麻烦问下，收到短信说我在境外消费了8000，我没出国，是不是被盗刷了？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0014", "text": "您好，信用卡额度只有8000，申请调额的流程是什么？？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0015", "text": "有没有刷卡返现的活动？积分是怎么累积的？", "intent_label": "points", "split": "train"}
-{"id": "ci-0016", "text": "您好，账单日是几号？我想把还款日改一下，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0017", "text": "想咨询一下装修贷款的利率，你们这边能办吗？，谢谢", "intent_label": "other", "split": "train"}
-{"id": "ci-0018", "text": "你好，我想问下，怎么提升超市联名卡的固定额度？现在50000不太够用。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0019", "text": "你好，我想问下，新用户办航空联名卡有什么活动？我想办一张？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0020", "text": "您好，我储蓄卡的取款密码忘了，是找你们处理吗？。", "intent_label": "other", "split": "train"}
-{"id": "ci-0021", "text": "请问想咨询一下装修贷款的利率，你们这边能办吗？？", "intent_label": "other", "split": "train"}
-{"id": "ci-0022", "text": "您好，我想申请一张金卡，需要准备哪些材料？？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0023", "text": "您好，你好，在吗？？", "intent_label": "other", "split": "train"}
-{"id": "ci-0024", "text": "请问卡片找不到了，先帮我冻结一下，可能落在家里", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0025", "text": "麻烦问下，我想申请一张超市联名卡，需要准备哪些材料？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0026", "text": "收到短信说我在境外消费了20000，我没出国，是不是被盗刷了？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0027", "text": "你好，我想问下，卡片找不到了，先帮我冻结一下，可能落在家里", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0028", "text": "我想申请一张航空联名卡，需要准备哪些材料？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0029", "text": "请问账单日是几号？我想把还款日改一下，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0030", "text": "麻烦问下，我的卡刚才在地铁上丢了，麻烦帮我挂失！？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0031", "text": "你好，我想问下，这个月账单出来了，怎么设置自动还款？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0032", "text": "请问卡片找不到了，先帮我冻结一下，可能落在家里。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0033", "text": "积分商城兑换的礼品一般多久发货？？", "intent_label": "points", "split": "train"}
-{"id": "ci-0034", "text": "我想申请一张超市联名卡，需要准备哪些材料？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0035", "text": "麻烦问下，想咨询一下装修贷款的利率，你们这边能办吗？？", "intent_label": "other", "split": "train"}
-{"id": "ci-0036", "text": "你好，我想问下，金卡的机场贵宾厅权益怎么使用？。", "intent_label": "points", "split": "train"}
-{"id": "ci-0037", "text": "账单日是几号？我想把还款日改一下", "intent_label": "repay", "split": "train"}
-{"id": "ci-0038", "text": "您好，刚还完款，怎么确认已经到账？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0039", "text": "麻烦问下，新用户办超市联名卡有什么活动？我想办一张。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0040", "text": "收到短信说我在境外消费了50000，我没出国，是不是被盗刷了？，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0041", "text": "您好，这个月账单出来了，怎么设置自动还款？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0042", "text": "请问收到短信说我在境外消费了3000，我没出国，是不是被盗刷了？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0043", "text": "麻烦问下，还了最低还款之后，剩下的部分利息怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0044", "text": "麻烦问下，卡片找不到了，先帮我冻结一下，可能落在家里，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0045", "text": "您好，超市联名卡的机场贵宾厅权益怎么使用？", "intent_label": "points", "split": "train"}
-{"id": "ci-0046", "text": "您好，我想申请一张白金卡，需要准备哪些材料？。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0047", "text": "我的卡刚才在地铁上丢了，麻烦帮我挂失！？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0048", "text": "第一次办信用卡，金卡的申请条件是什么？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0049", "text": "收到短信说我在境外消费了8000，我没出国，是不是被盗刷了？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0050", "text": "账单日是几号？我想把还款日改一下？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0051", "text": "账单日是几号？我想把还款日改一下。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0052", "text": "你好，我想问下，账单日是几号？我想把还款日改一下？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0053", "text": "第一次办信用卡，普通信用卡的申请条件是什么？。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0054", "text": "卡被ATM吞了，应该怎么处理？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0055", "text": "您好，还了最低还款之后，剩下的部分利息怎么算？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0056", "text": "你好，我想问下，收到短信说我在境外消费了50000，我没出国，是不是被盗刷了？，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0057", "text": "请问还了最低还款之后，剩下的部分利息怎么算？？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0058", "text": "请问卡被ATM吞了，应该怎么处理？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0059", "text": "麻烦问下，这个月账单出来了，怎么设置自动还款？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0060", "text": "您好，第一次办信用卡，普通信用卡的申请条件是什么？。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0061", "text": "你好，我想问下，信用卡额度只有15000，申请调额的流程是什么？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0062", "text": "麻烦问下，上次反映的问题现在处理得怎么样了？。", "intent_label": "other", "split": "train"}
-{"id": "ci-0063", "text": "您好，我的卡刚才在地铁上丢了，麻烦帮我挂失！？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0064", "text": "积分商城兑换的礼品一般多久发货？。", "intent_label": "points", "split": "train"}
-{"id": "ci-0065", "text": "请问账单日是几号？我想把还款日改一下？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0066", "text": "你好，我想问下，我想申请一张白金卡，需要准备哪些材料？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0067", "text": "卡片找不到了，先帮我冻结一下，可能落在家里", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0068", "text": "请问帮我查一下我家人的账单欠款。。", "intent_label": "other", "split": "train"}
-{"id": "ci-0069", "text": "你好，我想问下，刚还完款，怎么确认已经到账？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0070", "text": "请问新用户办普通信用卡有什么活动？我想办一张", "intent_label": "apply", "split": "train"}
-{"id": "ci-0071", "text": "请问怀疑卡片信息泄露了，帮我补换一张新卡，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0072", "text": "请问我的卡刚才在地铁上丢了，麻烦帮我挂失！。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0073", "text": "还了最低还款之后，剩下的部分利息怎么算？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0074", "text": "麻烦问下，我储蓄卡的取款密码忘了，是找你们处理吗？。", "intent_label": "other", "split": "train"}
-{"id": "ci-0075", "text": "请问年费是多少？刷满几笔可以免年费？，谢谢", "intent_label": "points", "split": "train"}
-{"id": "ci-0076", "text": "麻烦问下，我想把这笔消费办成6期分期，手续费怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0077", "text": "请问帮我查一下我家人的账单欠款。，谢谢", "intent_label": "other", "split": "train"}
-{"id": "ci-0078", "text": "我想把这笔消费办成6期分期，手续费怎么算？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0079", "text": "请问信用卡额度只有20000，申请调额的流程是什么？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0080", "text": "你好，在吗？", "intent_label": "other", "split": "train"}
-{"id": "ci-0081", "text": "我的积分快过期了，能兑换些什么？", "intent_label": "points", "split": "train"}
-{"id": "ci-0082", "text": "请问我储蓄卡的取款密码忘了，是找你们处理吗？。", "intent_label": "other", "split": "train"}
-{"id": "ci-0083", "text": "您好，年费是多少？刷满几笔可以免年费？", "intent_label": "points", "split": "train"}
-{"id": "ci-0084", "text": "这个月账单出来了，怎么设置自动还款？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0085", "text": "请问卡被ATM吞了，应该怎么处理？？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0086", "text": "麻烦问下，账单日是几号？我想把还款日改一下", "intent_label": "repay", "split": "train"}
-{"id": "ci-0087", "text": "请问收到短信说我在境外消费了3000，我没出国，是不是被盗刷了？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0088", "text": "请问普通信用卡的机场贵宾厅权益怎么使用？", "intent_label": "points", "split": "train"}
-{"id": "ci-0089", "text": "麻烦问下，我想把这笔消费办成6期分期，手续费怎么算？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0090", "text": "麻烦问下，第一次办信用卡，超市联名卡的申请条件是什么？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0091", "text": "怀疑卡片信息泄露了，帮我补换一张新卡", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0092", "text": "您好，我的卡刚才在地铁上丢了，麻烦帮我挂失！", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0093", "text": "麻烦问下，还了最低还款之后，剩下的部分利息怎么算？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0094", "text": "你好，我想问下，刚还完款，怎么确认已经到账？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0095", "text": "麻烦问下，第一次办信用卡，金卡的申请条件是什么？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0096", "text": "您好，卡片找不到了，先帮我冻结一下，可能落在家里。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0097", "text": "你好，我想问下，第一次办信用卡，普通信用卡的申请条件是什么？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0098", "text": "请问怎么提升航空联名卡的固定额度？现在3000不太够用？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0099", "text": "麻烦问下，我的卡刚才在地铁上丢了，麻烦帮我挂失！。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0100", "text": "你好，我想问下，我的积分快过期了，能兑换些什么？，谢谢", "intent_label": "points", "split": "train"}
-{"id": "ci-0101", "text": "这个月账单出来了，怎么设置自动还款？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0102", "text": "你好，我想问下，信用卡额度只有15000，申请调额的流程是什么？。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0103", "text": "麻烦问下，刚还完款，怎么确认已经到账？？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0104", "text": "请问还了最低还款之后，剩下的部分利息怎么算？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0105", "text": "你好，我想问下，上次反映的问题现在处理得怎么样了？？", "intent_label": "other", "split": "train"}
-{"id": "ci-0106", "text": "还了最低还款之后，剩下的部分利息怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0107", "text": "您好，刚还完款，怎么确认已经到账？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0108", "text": "您好，你好，在吗？", "intent_label": "other", "split": "train"}
-{"id": "ci-0109", "text": "您好，新用户办航空联名卡有什么活动？我想办一张", "intent_label": "apply", "split": "train"}
-{"id": "ci-0110", "text": "麻烦问下，怎么提升航空联名卡的固定额度？现在3000不太够用", "intent_label": "apply", "split": "train"}
-{"id": "ci-0111", "text": "您好，我想申请一张超市联名卡，需要准备哪些材料？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0112", "text": "你好，我想问下，第一次办信用卡，白金卡的申请条件是什么？？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0113", "text": "麻烦问下，我想把这笔消费办成12期分期，手续费怎么算？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0114", "text": "麻烦问下，账单日是几号？我想把还款日改一下？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0115", "text": "您好，还了最低还款之后，剩下的部分利息怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0116", "text": "您好，收到短信说我在境外消费了15000，我没出国，是不是被盗刷了？，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0117", "text": "请问还了最低还款之后，剩下的部分利息怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0118", "text": "麻烦问下，金卡的机场贵宾厅权益怎么使用？", "intent_label": "points", "split": "train"}
-{"id": "ci-0119", "text": "请问我想申请一张金卡，需要准备哪些材料？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0120", "text": "您好，新用户办金卡有什么活动？我想办一张", "intent_label": "apply", "split": "train"}
-{"id": "ci-0121", "text": "麻烦问下，新用户办白金卡有什么活动？我想办一张？", "intent_label": "apply", "split": "train"}
-{"id": "ci-0122", "text": "卡片找不到了，先帮我冻结一下，可能落在家里，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0123", "text": "您好，我想把这笔消费办成6期分期，手续费怎么算？，谢谢", "intent_label": "repay", "split": "train"}
-{"id": "ci-0124", "text": "我的卡刚才在地铁上丢了，麻烦帮我挂失！", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0125", "text": "我想把这笔消费办成3期分期，手续费怎么算？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0126", "text": "请问怀疑卡片信息泄露了，帮我补换一张新卡。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0127", "text": "你好，我想问下，这个月账单出来了，怎么设置自动还款？？", "intent_label": "repay", "split": "train"}
-{"id": "ci-0128", "text": "你好，我想问下，你好，在吗？，谢谢", "intent_label": "other", "split": "train"}
-{"id": "ci-0129", "text": "麻烦问下，卡被ATM吞了，应该怎么处理？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0130", "text": "请问新用户办白金卡有什么活动？我想办一张，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0131", "text": "你好，我想问下，积分商城兑换的礼品一般多久发货？，谢谢", "intent_label": "points", "split": "train"}
-{"id": "ci-0132", "text": "您好，卡被ATM吞了，应该怎么处理？。", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0133", "text": "麻烦问下，收到短信说我在境外消费了50000，我没出国，是不是被盗刷了？？", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0134", "text": "请问我的积分快过期了，能兑换些什么？，谢谢", "intent_label": "points", "split": "train"}
-{"id": "ci-0135", "text": "你好，我想问下，第一次办信用卡，白金卡的申请条件是什么？。", "intent_label": "apply", "split": "train"}
-{"id": "ci-0136", "text": "请问卡被ATM吞了，应该怎么处理？，谢谢", "intent_label": "card_lost", "split": "train"}
-{"id": "ci-0137", "text": "请问我想申请一张航空联名卡，需要准备哪些材料？，谢谢", "intent_label": "apply", "split": "train"}
-{"id": "ci-0138", "text": "你好，我想问下，白金卡的机场贵宾厅权益怎么使用？。", "intent_label": "points", "split": "train"}
-{"id": "ci-0139", "text": "刚还完款，怎么确认已经到账？。", "intent_label": "repay", "split": "train"}
-{"id": "ci-0140", "text": "您好，年费是多少？刷满几笔可以免年费？，谢谢", "intent_label": "points", "split": "val"}
-{"id": "ci-0141", "text": "你好，我想问下，我想申请一张普通信用卡，需要准备哪些材料？", "intent_label": "apply", "split": "val"}
-{"id": "ci-0142", "text": "请问积分商城兑换的礼品一般多久发货？。", "intent_label": "points", "split": "val"}
-{"id": "ci-0143", "text": "请问还了最低还款之后，剩下的部分利息怎么算？。", "intent_label": "repay", "split": "val"}
-{"id": "ci-0144", "text": "您好，我想把这笔消费办成12期分期，手续费怎么算？，谢谢", "intent_label": "repay", "split": "val"}
-{"id": "ci-0145", "text": "你好，我想问下，我的积分快过期了，能兑换些什么？。", "intent_label": "points", "split": "val"}
-{"id": "ci-0146", "text": "您好，我想申请一张白金卡，需要准备哪些材料？，谢谢", "intent_label": "apply", "split": "val"}
-{"id": "ci-0147", "text": "请问怀疑卡片信息泄露了，帮我补换一张新卡？", "intent_label": "card_lost", "split": "val"}
-{"id": "ci-0148", "text": "你好，我想问下，有没有刷卡返现的活动？积分是怎么累积的？，谢谢", "intent_label": "points", "split": "val"}
-{"id": "ci-0149", "text": "我想把这笔消费办成3期分期，手续费怎么算？？", "intent_label": "repay", "split": "val"}
-{"id": "ci-0150", "text": "麻烦问下，第一次办信用卡，航空联名卡的申请条件是什么？？", "intent_label": "apply", "split": "val"}
-{"id": "ci-0151", "text": "麻烦问下，怀疑卡片信息泄露了，帮我补换一张新卡。", "intent_label": "card_lost", "split": "val"}
-{"id": "ci-0152", "text": "你好，我想问下，账单日是几号？我想把还款日改一下，谢谢", "intent_label": "repay", "split": "val"}
-{"id": "ci-0153", "text": "请问新用户办白金卡有什么活动？我想办一张？", "intent_label": "apply", "split": "val"}
-{"id": "ci-0154", "text": "你好，我想问下，有没有刷卡返现的活动？积分是怎么累积的？。", "intent_label": "points", "split": "val"}
-{"id": "ci-0155", "text": "请问刚还完款，怎么确认已经到账？？", "intent_label": "repay", "split": "val"}
-{"id": "ci-0156", "text": "刚还完款，怎么确认已经到账？？", "intent_label": "repay", "split": "val"}
-{"id": "ci-0157", "text": "您好，收到短信说我在境外消费了50000，我没出国，是不是被盗刷了？，谢谢", "intent_label": "card_lost", "split": "val"}
-{"id": "ci-0158", "text": "收到短信说我在境外消费了15000，我没出国，是不是被盗刷了？", "intent_label": "card_lost", "split": "val"}
-{"id": "ci-0159", "text": "你好，我想问下，怎么提升超市联名卡的固定额度？现在50000不太够用？", "intent_label": "apply", "split": "val"}
-{"id": "ci-0160", "text": "你好，我想问下，我的卡刚才在地铁上丢了，麻烦帮我挂失！", "intent_label": "card_lost", "split": "val"}
-{"id": "ci-0161", "text": "怎么提升超市联名卡的固定额度？现在20000不太够用，谢谢", "intent_label": "apply", "split": "val"}
-{"id": "ci-0162", "text": "刚还完款，怎么确认已经到账？，谢谢", "intent_label": "repay", "split": "val"}
-{"id": "ci-0163", "text": "您好，我的积分快过期了，能兑换些什么？？", "intent_label": "points", "split": "val"}
-{"id": "ci-0164", "text": "你好，我想问下，账单日是几号？我想把还款日改一下。", "intent_label": "repay", "split": "val"}
-{"id": "ci-0165", "text": "有没有刷卡返现的活动？积分是怎么累积的？。", "intent_label": "points", "split": "val"}
-{"id": "ci-0166", "text": "你好，我想问下，你好，在吗？？", "intent_label": "other", "split": "val"}
-{"id": "ci-0167", "text": "请问有没有刷卡返现的活动？积分是怎么累积的？，谢谢", "intent_label": "points", "split": "val"}
-{"id": "ci-0168", "text": "麻烦问下，我的积分快过期了，能兑换些什么？？", "intent_label": "points", "split": "val"}
-{"id": "ci-0169", "text": "你好，我想问下，我的卡刚才在地铁上丢了，麻烦帮我挂失！，谢谢", "intent_label": "card_lost", "split": "val"}
-{"id": "ci-0170", "text": "请问我的卡刚才在地铁上丢了，麻烦帮我挂失！？", "intent_label": "card_lost", "split": "test"}
-{"id": "ci-0171", "text": "麻烦问下，怀疑卡片信息泄露了，帮我补换一张新卡，谢谢", "intent_label": "card_lost", "split": "test"}
-{"id": "ci-0172", "text": "麻烦问下，收到短信说我在境外消费了50000，我没出国，是不是被盗刷了？", "intent_label": "card_lost", "split": "test"}
-{"id": "ci-0173", "text": "卡片找不到了，先帮我冻结一下，可能落在家里？", "intent_label": "card_lost", "split": "test"}
-{"id": "ci-0174", "text": "您好，积分商城兑换的礼品一般多久发货？。", "intent_label": "points", "split": "test"}
-{"id": "ci-0175", "text": "新用户办白金卡有什么活动？我想办一张，谢谢", "intent_label": "apply", "split": "test"}
-{"id": "ci-0176", "text": "请问我储蓄卡的取款密码忘了，是找你们处理吗？", "intent_label": "other", "split": "test"}
-{"id": "ci-0177", "text": "麻烦问下，我的积分快过期了，能兑换些什么？，谢谢", "intent_label": "points", "split": "test"}
-{"id": "ci-0178", "text": "新用户办航空联名卡有什么活动？我想办一张", "intent_label": "apply", "split": "test"}
-{"id": "ci-0179", "text": "白金卡的机场贵宾厅权益怎么使用？，谢谢", "intent_label": "points", "split": "test"}
-{"id": "ci-0180", "text": "你好，我想问下，怎么提升普通信用卡的固定额度？现在8000不太够用", "intent_label": "apply", "split": "test"}
-{"id": "ci-0181", "text": "您好，我想把这笔消费办成6期分期，手续费怎么算？", "intent_label": "repay", "split": "test"}
-{"id": "ci-0182", "text": "麻烦问下，还了最低还款之后，剩下的部分利息怎么算？", "intent_label": "repay", "split": "test"}
-{"id": "ci-0183", "text": "上次反映的问题现在处理得怎么样了？？", "intent_label": "other", "split": "test"}
-{"id": "ci-0184", "text": "请问信用卡额度只有3000，申请调额的流程是什么？，谢谢", "intent_label": "apply", "split": "test"}
-{"id": "ci-0185", "text": "您好，这个月账单出来了，怎么设置自动还款？。", "intent_label": "repay", "split": "test"}
-{"id": "ci-0186", "text": "麻烦问下，我想申请一张航空联名卡，需要准备哪些材料？，谢谢", "intent_label": "apply", "split": "test"}
-{"id": "ci-0187", "text": "麻烦问下，我的积分快过期了，能兑换些什么？", "intent_label": "points", "split": "test"}
-{"id": "ci-0188", "text": "您好，想咨询一下装修贷款的利率，你们这边能办吗？", "intent_label": "other", "split": "test"}
-{"id": "ci-0189", "text": "你好，我想问下，你好，在吗？。", "intent_label": "other", "split": "test"}
-{"id": "ci-0190", "text": "请问刚还完款，怎么确认已经到账？。", "intent_label": "repay", "split": "test"}
-{"id": "ci-0191", "text": "请问新用户办金卡有什么活动？我想办一张？", "intent_label": "apply", "split": "test"}
-{"id": "ci-0192", "text": "您好，上次反映的问题现在处理得怎么样了？。", "intent_label": "other", "split": "test"}
-{"id": "ci-0193", "text": "卡被ATM吞了，应该怎么处理？？", "intent_label": "card_lost", "split": "test"}
-{"id": "ci-0194", "text": "麻烦问下，新用户办超市联名卡有什么活动？我想办一张，谢谢", "intent_label": "apply", "split": "test"}
-{"id": "ci-0195", "text": "你好，我想问下，积分商城兑换的礼品一般多久发货？？", "intent_label": "points", "split": "test"}
-{"id": "ci-0196", "text": "您好，怀疑卡片信息泄露了，帮我补换一张新卡，谢谢", "intent_label": "card_lost", "split": "test"}
-{"id": "ci-0197", "text": "麻烦问下，我想申请一张白金卡，需要准备哪些材料？？", "intent_label": "apply", "split": "test"}
-{"id": "ci-0198", "text": "新用户办航空联名卡有什么活动？我想办一张，谢谢", "intent_label": "apply", "split": "test"}
-{"id": "ci-0199", "text": "刚还完款，怎么确认已经到账？", "intent_label": "repay", "split": "test"}
+{"id": "ci-0000", "text": "刚毕业入职两个月，能申请你们家的联名信用卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0001", "text": "已有卡用了半年，想把固额从一万提到三万，需要提交流水吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0002", "text": "学生党办不了主卡的话，附属卡有没有门槛？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0003", "text": "临时额度批下来后有效期多久，到期没还算逾期吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0004", "text": "征信查得严不严，最近一个月申过两次房贷会影响下卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0005", "text": "自由职业没有单位打卡工资，用存款证明可以申白金卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0006", "text": "名下已经有你们一张金卡了，再申二卡是共享额度还是独立额度？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0007", "text": "网申提交一周了一直显示审批中，是不是需要补交社保截图？", "intent_label": "apply", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0008", "text": "上次被拒了，要隔多久才能重新提交申请？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0009", "text": "新办的实体卡寄到了，在App里怎么激活并设置交易密码？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0010", "text": "想把普通卡升级成黑卡，资产达标后是自动邀约还是自己点申请？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0011", "text": "个税App的收入明细能作为提额的辅助材料上传吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0012", "text": "我是外籍人士，持护照和工作居留许可可以办主卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0013", "text": "帮父母办两张附属卡，他们超过65岁了还能批吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0014", "text": "系统刚给我发了提额邀请短信，点进去却提示暂时无法办理。", "intent_label": "apply", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0015", "text": "搬新家了，刚批下来的新卡能不能改寄到现在的地址？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0016", "text": "个体户没有工资条，拿营业执照和近半年流水申卡通过率高吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0017", "text": "面签的时候忘了带身份证原件，只带了电子身份证可以吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0018", "text": "卡额度只有五千根本不够买机票，申请临时额度一般多久出结果？", "intent_label": "apply", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0019", "text": "我名下有七家银行的信用卡了，申请你们家会被拒吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0020", "text": "线上批卡成功了，必须去线下网点面签才能用虚拟卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0021", "text": "申请进度里写着需要人工电话核实，漏接了电话怎么办？", "intent_label": "apply", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0022", "text": "我想把附属卡的每月消费限额调高到八千块。", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0023", "text": "刚办了你们家的储蓄卡，绑定工资代发后申信用卡会不会更容易？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0024", "text": "申请表里的紧急联系人填朋友可以吗，还是必须填直系亲属？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0025", "text": "以前销过你们家的卡，现在再申请算新户还是老户？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0026", "text": "审批通过后多久能拿到实体卡，能不能发顺丰加急？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0027", "text": "买车想刷大额，怎么申请专项分期额度或者调高固定额度？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0028", "text": "上个月账单全额还了，为什么可用额度还是没恢复？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0029", "text": "账单日是每月5号，想改到20号，今年能改几次？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0030", "text": "做6期账单分期提前结清，剩下的手续费还要收吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0031", "text": "容时容差是几天，晚到账半天算不算违约金？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0032", "text": "绑定储蓄卡自动扣款，扣款失败后会不会发短信提醒？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0033", "text": "刚用支付宝还了五千，但App账单还是显示待还款。", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0034", "text": "如果只还了最低还款额，这个月的免息期是不是就没有了？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0035", "text": "怎么把自动还款改成按全额扣款，现在默认好像是最低还款？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0036", "text": "这笔三万的消费想做12期分期，折合年化利率大概是多少？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0037", "text": "不小心把钱还多了，多出来的部分抵扣下期账单还是能免手续费提出来？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0038", "text": "美元账单可以用人民币自动购汇还款吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0039", "text": "昨天是还款日我忘了，今天早上刚补上，会不会上征信？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0040", "text": "账单明细里有一笔128元的利息，我记得上期全还了，帮我核对一下。", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0041", "text": "我想取消绑定之前的建行自动还款账户，换成招行卡。", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0042", "text": "未出账单里的消费能不能提前做单笔分期？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0043", "text": "跨行转账还款到信用卡一般多久能到账，周末处理吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0044", "text": "上个月办了3期免息分期，为什么这期账单还是扣了手续费？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0045", "text": "出差没收到纸质账单，在哪里可以下载近六个月的PDF电子账单？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0046", "text": "我把账单还清后收到一条退款，这笔退款能抵扣下个月的还款额吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0047", "text": "自动还款一般是在还款日当天几点扣款？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0048", "text": "临时额度用掉了五千，这五千能参加账单分期吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0049", "text": "分期还到一半不想分期了，App里找不到提前还款入口。", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0050", "text": "上期少还了三块五毛钱，今天发现扣了几百块循环利息，能申请减免吗？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0051", "text": "还款日正好撞上国庆节，会顺延到节后第一个工作日吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0052", "text": "家人帮我往信用卡里还款，需要填写我的什么信息？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0053", "text": "外币消费入账的汇率是按消费当天算还是按还款日算？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0054", "text": "账单日刚过就刷卡，是不是就能享受最长的免息期？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0055", "text": "我想查一下这期账单的应还总额和最低还款额分别是多少。", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0056", "text": "人在机场没带卡，手机刚收到一笔外币预授权，先帮我锁卡。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0057", "text": "卡片磁条消磁刷不出来，但卡还在手里，是走挂失还是补卡？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0058", "text": "CVV码不小心发到群里了，怎么立刻作废旧卡号？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0059", "text": "便利店ATM吞卡了，柜员机没吐出来，现在需要冻结吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0060", "text": "境外免密支付开关在哪里关，我不想开通小额免密。", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0061", "text": "卡面折断芯片裂了，申请损坏换卡要收制卡工本费吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0062", "text": "凌晨连续收到三条境外网站的扣款失败短信，我卡就在身上。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0063", "text": "昨晚吃饭落餐厅了，今天去找没找到，帮我办理正式挂失。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0064", "text": "之前临时冻结了卡，现在在抽屉里找到了，怎么解除锁定？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0065", "text": "挂失补发的新卡卡号会变吗，绑定的微信和支付宝用不用重绑？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0066", "text": "怀疑在国外加油站被侧录了，回国后怎么免费换一张新卡？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0067", "text": "手机丢了，里面绑了Apple Pay信用卡，先帮我停用设备卡号。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0068", "text": "账单上出现一笔不认识的商户扣款，金额99美元，怎么申请拒付？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0069", "text": "卡马上到期了，银行会自动寄新卡过来吗，还是我要自己点续卡？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0070", "text": "孩子拿我卡偷偷充值游戏了，怎么先锁住线上支付功能？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0071", "text": "交易密码连续输错三次被锁了，必须去柜台解锁吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0072", "text": "我在海外出差卡被偷了，能不能申请紧急替代卡或者紧急取现？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0073", "text": "收到陌生链接输了卡号和验证码，刚被转走三千块，快帮我止付。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0074", "text": "刚办的挂失，挂失费60元会从我下期账单里扣吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0075", "text": "附属卡丢了，冻结附属卡会不会影响我主卡正常刷？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0076", "text": "卡片有效期就写着03/26，到期后旧卡还能不能收退款？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0077", "text": "莫名其妙收到一笔动账通知，提示我在异地ATM查询余额。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0078", "text": "补卡已经申请五天了，怎么一直没看到快递单号？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0079", "text": "我觉得卡信息可能泄露了，能不能直接换个新卡号但保留原账单和积分？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0080", "text": "在酒店刷卡退房后，又被重复划走了一笔莫名的预授权。", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0081", "text": "怎么设置夜间禁止境外线上交易的安全锁？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0082", "text": "吞卡后银行说要等三天清机，这段时间卡一直处于冻结状态吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0083", "text": "包被抢了，卡和身份证都在里面，先帮我口头挂失。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0084", "text": "刷卡积分和里程兑换比例是多少，航空卡有上限吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0085", "text": "刚性年费卡刷免政策是什么，刷满6笔就能免吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0086", "text": "机场贵宾厅带同行人要扣几次权益点？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0087", "text": "超市联名卡的返现是次月入账还是直接抵扣账单？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0088", "text": "今年账单里突然扣了680元年费，我记得刷够次数了怎么没免？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0089", "text": "积分快到期清零了，怎么在商城里换成星巴克券或视频会员？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0090", "text": "为什么我在医院和买房交税刷了几万块，一分积分都没涨？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0091", "text": "生日当月刷卡是不是有双倍或者多倍积分活动？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0092", "text": "白金卡送的免费洗车和代驾券怎么预约使用？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0093", "text": "两张不同卡种的积分能不能合并在一起兑换机票？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0094", "text": "航空延误险怎么理赔，航班晚点4小时能赔多少钱？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0095", "text": "参加周三半价美食活动，是买单直接立减还是先付全款再返现？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0096", "text": "附属卡有没有年费，主卡刷免后附属卡也跟着免吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0097", "text": "去年在积分商城换的电饭煲坏了，能保修或者退回积分吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0098", "text": "境外刷卡笔笔返现1%的活动需要提前在App里报名吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0099", "text": "可以用积分抵扣今年的白金卡年费吗，需要多少分？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0100", "text": "高铁休息室权益怎么核销，扫码还是刷实体卡？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0101", "text": "我退货了一笔消费，之前送的返现奖励会被扣回吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0102", "text": "积分的有效期是永久有效还是按自然年滚动清零？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0103", "text": "微信和支付宝绑卡消费现在到底算不算有效积分？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0104", "text": "高端卡附赠的体检套餐能不能转给配偶用？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0105", "text": "加油满200返20的活动名额每天几点刷新？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0106", "text": "新户礼刷满三笔99元达标了，拉杆箱什么时候发货？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0107", "text": "道路救援服务一年能免费叫几次，支持高速拖车吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0108", "text": "兑换的酒店免费房晚券，节假日可以用吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0109", "text": "这个月参加消费达标抽奖中了一张立减金，在哪里查看？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0110", "text": "我的积分余额突然少了两千，能帮我查一下扣分明细吗？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0111", "text": "为什么我的金卡没有机场接送机权益，需要升级到什么级别？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0112", "text": "既想问分期利息，又想顺便挂失丢掉的卡，你们一起处理吗？", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0113", "text": "借记卡网银盾丢了怎么补办，跟信用卡是一个部门吗？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0114", "text": "营业厅几点下班，我想去存一笔现金。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0115", "text": "上次投诉的客服态度问题现在有回访结果了吗？", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0116", "text": "在吗", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0117", "text": "我想提前还一部分房贷，违约金怎么算？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0118", "text": "你们银行三年期大额存单现在的利率是多少？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0119", "text": "帮我查一下我老公名下还欠多少钱。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0120", "text": "手机银行登录密码忘了，一直提示人脸识别失败。", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0121", "text": "我买的那只基金亏了不少，要不要现在赎回？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0122", "text": "怎么把信用卡里的钱和理财账户一起注销？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0123", "text": "你们今天系统是不是崩了，好几个页面都打不开。", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0124", "text": "帮我开一份个人征信报告，我现在就要打印。", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0125", "text": "想咨询一下企业对公账户开户需要带哪些公章？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0126", "text": "我刚刚顺便想问问积分怎么换，另外下个月还款日能不能改，还有卡好像找不到了。", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0127", "text": "为什么我收不到任何短信验证码，是运营商屏蔽了吗？", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0128", "text": "你们 App 的界面太难用了，能不能提个产品建议？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0129", "text": "我昨天存了两万块定期，现在想提前支取。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0130", "text": "还是不行，你们自己后台看一眼吧。", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0131", "text": "工资卡被冻结了，派出所让我来找银行问原因。", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0132", "text": "外汇结汇每年五万美元额度怎么查询？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0133", "text": "你们这边有没有招聘柜员或者客服的岗位？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0134", "text": "转账给陌生人转错了账户，能不能帮我追回来？", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci-0135", "text": "之前说的那个事处理得怎么样了？", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci-0136", "text": "能不能顺便帮我查一下附近哪家网点有美元现钞？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0137", "text": "装修贷的年化利率和办卡提额的条件分别是什么？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0138", "text": "我不想听语音播报，直接给我接真人。", "intent_label": "other", "human_requested": true, "urgency": 0, "split": "train"}
+{"id": "ci-0139", "text": "你们的客服热线是多少，国际长途怎么拨？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci-0140", "text": "首卡审批一般要几个工作日，进度在哪里查？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0141", "text": "名下有车有房无贷款，申高端白金卡大概能给多少额度？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0142", "text": "想把现有卡的固定额度从三万调到五万，系统提示综合评分不足。", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0143", "text": "刚换了工作单位，更新工作证明后多久能重新申请提额？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0144", "text": "临时额度到期前能不能申请延期一个月？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0145", "text": "帮老婆办一张附属卡，需要她本人去网点签字吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0146", "text": "最低还款额按百分之几算，会影响征信吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0147", "text": "账单分期手续费是一次性收取还是每期分摊？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0148", "text": "用云闪付给信用卡还款，要收手续费吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0149", "text": "这期账单还没出，我可以先提前还掉一部分降低负债率吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0150", "text": "扣款账户余额不足导致自动还款失败，今天补进去还会二次扣吗？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0151", "text": "申请修改账单日后，是当月生效还是下个账单周期生效？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0152", "text": "凌晨收到两笔境外消费验证码，我根本没下单，快帮我止付。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "val"}
+{"id": "ci-0153", "text": "钱包不知道落在出租车还是餐厅了，先帮我临时锁卡。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "val"}
+{"id": "ci-0154", "text": "信用卡芯片接触不良刷不了，申请换卡大概要几天寄到？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0155", "text": "刚发现一笔陌生的订阅扣款，连续扣了三个月了，帮我停掉并查一下。", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0156", "text": "ATM机吐卡超时直接把卡吸回去了，里面有安全风险吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0157", "text": "我想把境外无卡支付功能关掉，防止被盗刷。", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0158", "text": "积分商城兑换的电子券什么时候过期，能退积分吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0159", "text": "年费刷免要求是按自然年统计还是按开卡周年统计？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0160", "text": "我的航空联名卡里程怎么还没转到航空公司会员账号里？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0161", "text": "白金卡的境外Wifi租赁权益一年可以领几天？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0162", "text": "刷卡满额送的返现券一直没到账，能帮我查一下达标进度吗？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0163", "text": "为什么这笔商场消费没有累积积分，是不是商户MCC码的问题？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0164", "text": "房贷提前还款违约金怎么算，顺便问下能办卡吗？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0165", "text": "你们这边能办个人经营贷吗？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0166", "text": "我想把储蓄卡的每日转账限额从五万调高到二十万。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0167", "text": "你好，有个急事，方便现在帮我看看吗？", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci-0168", "text": "积分能换什么，顺便帮我查一下昨天那笔盗刷和账单日。", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "val"}
+{"id": "ci-0169", "text": "最近美元理财收益率怎么样，适合现在买吗？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci-0170", "text": "换了新工作单位，想重新评估一下信用卡额度。", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0171", "text": "本科在校生没有固定收入，能申请校园版信用卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0172", "text": "想申请一张专门用于海淘返现的多币种卡，有什么条件？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0173", "text": "系统显示我预审批额度两万，提交后会不会最终拒批？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0174", "text": "二卡审核通过后，多久能在手机银行里看到新卡信息？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0175", "text": "能不能申请把我的固定额度降低一点，怕刷超了。", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0176", "text": "多还进去的溢缴款取出来要收手续费吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0177", "text": "如果本月全额还不上，做分期和只还最低哪个更划算？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0178", "text": "怎么把电子账单的接收邮箱改成新的工作邮箱？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0179", "text": "刚在ATM存现金还款，为什么还没收到入账短信？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci-0180", "text": "账单日当天刷的消费，是计入本期账单还是下期账单？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0181", "text": "自动还款支持绑定其他银行的储蓄卡吗，还是只能绑本行卡？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0182", "text": "钱包在地铁上被顺走了，里面有信用卡，立刻帮我挂失。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "test"}
+{"id": "ci-0183", "text": "刚刚收到短信说我在国外刷了两百欧元，但我人在国内。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "test"}
+{"id": "ci-0184", "text": "卡片背面签名栏磨损严重，还能正常用吗，需要补换新卡吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0185", "text": "手机银行里不小心点了锁卡，现在结账刷不了，怎么马上解锁？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci-0186", "text": "我怀疑家人拍照记下了我的卡号和安全码，想换一个新卡号。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "test"}
+{"id": "ci-0187", "text": "异地ATM取钱时机器卡顿没吐卡，我现在应该怎么做？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "test"}
+{"id": "ci-0188", "text": "酒店权益今年还没用完，能转赠给家里人吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0189", "text": "年底前有三万积分要过期了，有没有不用凑单就能直接换的东西？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci-0190", "text": "为什么今年扣了年费，App里不是写着首年免年费吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0191", "text": "周五加油返现活动需要刷满指定金额吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0192", "text": "贵宾厅权益除了本人用，扣点数能给同行同事进吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci-0193", "text": "用积分兑换的星巴克电子码提示已使用，可我没去喝过。", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci-0194", "text": "在吗，帮我查一下账户里那笔莫名其妙的扣款。", "intent_label": "other", "split": "test"}
+{"id": "ci-0195", "text": "我不想听机器人说话了，投诉渠道在哪里？", "intent_label": "other", "split": "test"}
+{"id": "ci-0196", "text": "请问你们周末有值班的支行网点可以办对公业务吗？", "intent_label": "other", "split": "test"}
+{"id": "ci-0197", "text": "我想查一下我朋友申请信用卡的审批进度。", "intent_label": "other", "split": "test"}
+{"id": "ci-0198", "text": "储蓄卡U盾驱动怎么在苹果电脑上安装？", "intent_label": "other", "split": "test"}
+{"id": "ci-0199", "text": "车贷快还完了，解压绿本要找哪家分行？", "intent_label": "other", "split": "test"}
+{"id": "ci2-0000", "text": "刚入职试用期能申请你们家的联名卡吗？额度大概多少？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0001", "text": "持卡满一年了，想把固定额度从两万提到五万，需要补什么证明？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0002", "text": "配偶没有独立收入，能给她办一张附属卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0003", "text": "下周要买机票，申请的临时额度一般多久能批下来？", "intent_label": "apply", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0004", "text": "网申显示需要电话核实，漏接了两次，请转人工帮我重新安排。", "intent_label": "apply", "human_requested": true, "urgency": 1, "split": "train"}
+{"id": "ci2-0005", "text": "朋友说办卡要找人工才快，但我自己先问下销户后再申算不算新户？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0006", "text": "想把名下金卡升级成白金卡，资产达标后是自动邀约还是自己申请？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0007", "text": "社保缴纳记录能在App里直接授权调取吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0008", "text": "上次申卡被拒了，要隔几个月才能再提交？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0009", "text": "刚收到实体卡，怎么在手机银行里激活并设密码？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0010", "text": "二卡审核通过后，能不能先用虚拟卡号绑微信？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0011", "text": "我想把附属卡每月消费限额调低一点，别让家里人刷超了。", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0012", "text": "今天要付装修定金，系统却提示提额通道维护中，找人工客服看看。", "intent_label": "apply", "human_requested": true, "urgency": 2, "split": "train"}
+{"id": "ci2-0013", "text": "个体户没有工资流水，用营业执照和纳税记录申卡通过率高吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0014", "text": "账单日是每月10号，想改到25号，今年还能改吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0015", "text": "昨天全额还款了，为什么今天可用额度还没恢复？", "intent_label": "repay", "human_requested": false, "urgency": "1", "split": "train"}
+{"id": "ci2-0016", "text": "做6期账单分期后提前结清，剩余手续费还要交吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0017", "text": "今天就是最后还款日，自动扣款失败了，请立刻接真人帮我处理。", "intent_label": "repay", "human_requested": true, "urgency": 2, "split": "train"}
+{"id": "ci2-0018", "text": "容时容差是几天，晚到账半天算不算逾期上征信？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0019", "text": "不用转人工，我就想问下只还最低还款额后免息期还有吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0020", "text": "怎么把自动还款的扣款卡从建行换成招行？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0021", "text": "美元账单可以用人民币自动购汇还款吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0022", "text": "账单里多了一笔120元利息，我上期明明全还了，请核对。", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0023", "text": "未出账单的消费能不能提前做单笔分期？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0024", "text": "跨行转账还信用卡一般多久到账，周末处理吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0025", "text": "怎么下载近半年的PDF电子账单用来报销？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0026", "text": "多还进去的溢缴款取出来要收手续费吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0027", "text": "还款日撞上法定节假日会顺延吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0028", "text": "刚收到短信说我在国外刷了500欧元，但我人在国内，快帮我锁卡！", "intent_label": "card_lost", "human_requested": true, "urgency": 2, "split": "train"}
+{"id": "ci2-0029", "text": "钱包在地铁上丢了，里面有信用卡，立刻帮我挂失。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci2-0030", "text": "卡片磁条消磁刷不出来，但卡还在手里，走补卡还是挂失？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0031", "text": "CVV码不小心发到工作群里了，怎么立刻作废旧卡号？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci2-0032", "text": "ATM吞卡了没吐出来，我现在需要冻结吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0033", "text": "境外免密支付开关在哪里关，我不想开通小额免密。", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0034", "text": "之前临时冻结了卡，现在找到了，怎么解除锁定？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0035", "text": "手机丢了，里面绑了Apple Pay信用卡，帮我停用设备卡号。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci2-0036", "text": "账单上出现一笔不认识的境外扣款，请转主管帮我申请拒付。", "intent_label": "card_lost", "human_requested": true, "urgency": 2, "split": "train"}
+{"id": "ci2-0037", "text": "交易密码连续输错三次被锁了，必须去网点解锁吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0038", "text": "附属卡丢了，冻结附属卡会影响主卡正常刷卡吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0039", "text": "补卡申请了五天还没看到快递单号，能查一下吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0040", "text": "卡面折断芯片裂了，申请损坏换卡要收工本费吗？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0041", "text": "怎么设置夜间禁止境外线上交易的安全锁？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0042", "text": "刷卡积分换航空里程的比例是多少，每年有上限吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0043", "text": "刚性年费卡刷免政策是什么，刷满6笔就能免吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0044", "text": "机场贵宾厅带同行人要扣几次权益点？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0045", "text": "超市联名卡的返现是次月入账还是直接抵扣账单？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0046", "text": "今年突然扣了680元年费，我刷够次数了怎么没免？请转人工核对。", "intent_label": "points", "human_requested": true, "urgency": 1, "split": "train"}
+{"id": "ci2-0047", "text": "积分快到期清零了，怎么在商城里换成咖啡券？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0048", "text": "为什么在医院和买房交税刷卡没有累积积分？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0049", "text": "生日当月刷卡是不是有双倍积分活动？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0050", "text": "白金卡送的免费洗车和代驾券怎么预约使用？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0051", "text": "两张不同卡种的积分能不能合并兑换机票？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0052", "text": "航空延误险怎么理赔，晚点4小时能赔多少？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0053", "text": "退货了一笔消费，之前送的返现奖励会被扣回吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0054", "text": "可以用积分抵扣今年的白金卡年费吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0055", "text": "高铁休息室权益怎么核销，扫码还是刷实体卡？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0056", "text": "既想问分期利息，又想顺便挂失丢掉的卡，你们一起处理吗？", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci2-0057", "text": "借记卡网银盾丢了怎么补办，跟信用卡是一个部门吗？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0058", "text": "营业厅几点下班，我想去存一笔现金。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0059", "text": "上次投诉的客服态度问题现在有回访结果了吗？", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0060", "text": "我不想听机器人说话了，直接给我接人工客服。", "intent_label": "other", "human_requested": true, "urgency": 0, "split": "train"}
+{"id": "ci2-0061", "text": "我想提前还一部分房贷，违约金怎么算？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0062", "text": "帮我查一下我老公名下还欠多少钱。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0063", "text": "手机银行登录密码忘了，一直提示人脸识别失败。", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0064", "text": "你们今天系统是不是崩了，好几个页面都打不开。", "intent_label": "other", "human_requested": false, "urgency": 1, "split": "train"}
+{"id": "ci2-0065", "text": "帮我开一份个人征信报告，我现在就要打印。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0066", "text": "工资卡被冻结了，派出所让我来找银行问原因。", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "train"}
+{"id": "ci2-0067", "text": "外汇结汇每年五万美元额度怎么查询？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0068", "text": "装修贷的年化利率和办卡提额的条件分别是什么？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0069", "text": "在吗，后台看一眼我那个账户怎么回事。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "train"}
+{"id": "ci2-0070", "text": "首卡审批一般要几个工作日，进度在哪里查？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0071", "text": "名下有车有房无贷款，申高端白金卡大概能给多少额度？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0072", "text": "临时额度到期前能不能申请延期一个月？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0073", "text": "最低还款额按百分之几算，会影响征信吗？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0074", "text": "账单分期手续费是一次性收取还是每期分摊？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0075", "text": "自动还款失败后今天补进去还会二次扣吗？请转人工。", "intent_label": "repay", "human_requested": true, "urgency": 1, "split": "val"}
+{"id": "ci2-0076", "text": "凌晨收到两笔境外消费验证码，我根本没下单，快帮我止付。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "val"}
+{"id": "ci2-0077", "text": "钱包不知道落在出租车还是餐厅了，先帮我临时锁卡。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "val"}
+{"id": "ci2-0078", "text": "信用卡芯片接触不良刷不了，申请换卡大概要几天？", "intent_label": "card_lost", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0079", "text": "积分商城兑换的电子券什么时候过期，能退积分吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0080", "text": "年费刷免要求是按自然年统计还是按开卡周年统计？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0081", "text": "航空联名卡里程怎么还没转到航司账号里？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "val"}
+{"id": "ci2-0082", "text": "房贷提前还款违约金怎么算，顺便问下能办卡吗？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0083", "text": "我想把储蓄卡每日转账限额从五万调高到二十万。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "val"}
+{"id": "ci2-0084", "text": "积分能换什么，顺便帮我查一下昨天那笔盗刷和账单日。", "intent_label": "other", "human_requested": false, "urgency": 2, "split": "val"}
+{"id": "ci2-0085", "text": "换了新工作单位，想重新评估一下信用卡额度。", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0086", "text": "本科在校生没有固定收入，能申请校园版信用卡吗？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0087", "text": "能不能申请把固定额度调低一点，怕刷超了？", "intent_label": "apply", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0088", "text": "如果本月全额还不上，做分期和只还最低哪个更划算？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0089", "text": "怎么把电子账单的接收邮箱改成新的工作邮箱？", "intent_label": "repay", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0090", "text": "刚在ATM存现金还款，为什么还没收到入账短信？", "intent_label": "repay", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci2-0091", "text": "刚刚收到短信说我在国外刷了两百欧元，但我人在国内。", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "test"}
+{"id": "ci2-0092", "text": "手机银行里不小心点了锁卡，现在结账刷不了，怎么马上解锁？", "intent_label": "card_lost", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci2-0093", "text": "异地ATM取钱时机器卡顿没吐卡，我现在应该怎么做？", "intent_label": "card_lost", "human_requested": false, "urgency": 2, "split": "test"}
+{"id": "ci2-0094", "text": "酒店权益今年还没用完，能转赠给家里人吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0095", "text": "年底有三万积分要过期了，有没有不用凑单就能直接换的？", "intent_label": "points", "human_requested": false, "urgency": 1, "split": "test"}
+{"id": "ci2-0096", "text": "周五加油返现活动需要刷满指定金额吗？", "intent_label": "points", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0097", "text": "我不想听机器人说话了，投诉渠道在哪里？", "intent_label": "other", "human_requested": true, "urgency": 0, "split": "test"}
+{"id": "ci2-0098", "text": "我想查一下我朋友申请信用卡的审批进度。", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "test"}
+{"id": "ci2-0099", "text": "车贷快还完了，解压绿本要找哪家分行？", "intent_label": "other", "human_requested": false, "urgency": 0, "split": "test"}

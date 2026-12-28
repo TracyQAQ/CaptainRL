@@ -121,7 +121,7 @@ def read_noul(raw: dict | None, question: str) -> float:
 
 
 def read_score(raw: dict | None, question: str, levels: int) -> float:
-    """读 score 题，返回 [0, levels-1] 内的等级值。"""
+    """读 score 题，保留 [0, levels-1] 内的连续期望浮点值。"""
     ans = _answer(raw, question)
     if ans.get("type") != "score":
         raise PolicyParseError(f"{question!r} 不是 score 类型")

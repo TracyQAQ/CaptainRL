@@ -179,7 +179,7 @@ def _add_common(sp: argparse.ArgumentParser) -> None:
                     help="最多保留的阶段快照份数（按全局步数轮转，旧的先删）")
 
     # ---- model ----
-    sp.add_argument("--base-model", default="D:/PycharmProjects/laya-train/laya-multilingual",
+    sp.add_argument("--base-model", default="D:\\PycharmProjects\\CaptainRL\\base_models\\laya-multilingual",
                     help="本地基础模型目录（含 rl_agent_config.json）")
     sp.add_argument("--lang", default="zh", help="语言")
     sp.add_argument("--max-len", type=int, default=1024, help="主序列最大长度")

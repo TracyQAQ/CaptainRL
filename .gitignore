@@ -6,6 +6,9 @@ venv/
 .idea/
 .vscode/
 
+# 原始模型权重
+base_models/
+
 # 训练产物：模型权重大文件，不进 Git
 trained_models/
 outputs/
